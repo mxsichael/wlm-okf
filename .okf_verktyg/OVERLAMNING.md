@@ -17,6 +17,16 @@ Startades i en tråd i Abadyl-projektet och flyttas till WLM-projektet. Inget i 
 * Webbapp i `.okf_verktyg/redigera/` inställd på port 8091 (inte startad).
 * Inventering av `H:\wlm` körd via Remote Control på meguru → `H:\agents\wlm\rapporter\inventering_2026-12-12.md` och `fillista_2026-12-12.csv`.
 
+## Inventeringen i korthet (2026-12-12)
+* 42 329 filer, 124,6 GB, 1 544 mappar. Största: shadowcatcher 31,1 GB (17,2 GB Modo-backuper), heavenly_J 22,7, _google_drive 19,9 (21 296 filer), wlm_skopein_vr 15,4, Exhibition_images 6,7, artiklar_texter 4,6, sound_design 2,5 (mest Cubase/Steinberg-installationer).
+* Många tomma mappar (alla undermappar i artiklar_texter\texter, bilder\*, concepts, Modo, unity_projects m.fl.): kanske molnplatshållare eller missade vid kopieringen. Michael ska kontrollera mot originalet.
+* Utan Drive-kopian (som fått nedladdningsdatum): 2020: 58 filer, 2021: 2 017, 2022: 5 662, 2023: 794, 2024: 3 511, 2025: 7 392, 2026: 1 588.
+* ~110 riktiga projekttexter, nästan alla i `_google_drive\WLM` (se listan i inventeringsrapporten). Drive-kopian har en undermapp WLM\WLM som till stor del upprepar mappnamnen (troligen delade zip-filer).
+* Dubbletter (namn+storlek): 7 069 grupper, ca 21 GB extra.
+* Mappnamn antyder iterationer (Iteration_01/02, ringar IR/MR/OR, siluetter), delprojekt (Shadowcatcher, Shadowland/Report from the Shadowlands, Heavenly J/stargate, 31 objects, Skopein VR/mandala_grotto, light rig), visningar (Vita ladan, IAC, Kulturkvarteret Kristianstad, Tjörnedala), platser (Bonn, Malmö, Kristianstad, Linköping, Milano, Bjärred). Bara namn, inte fastställda fakta.
+* Meguru: Python 3.12.10, git 2.56.1, Docker 29.8.2, exiftool saknas, ca 1 254 GB ledigt på H:. `\\desiworld\mejiro` nåbar men har ingen WLM-mapp ännu (Synology-spegeln inte uppsatt).
+* Strukturförslaget med alla alternativ: `STRUKTURFORSLAG_2026-12-10.md` i den här mappen.
+
 ## Kvar
 1. Första grafinnehåll ur inventeringen (maskinversioner, platser, utställningar, dokument). Kandidater i Drive: talmanus Umbra Machine (två versioner, nov 2026), "Landscape wandering machine" (introtext), presentationen wlm_2026, "Book chapter the willful machine HKR", "Report from the Shadowlands" (utställningstexter 2026), Vita ladan, skopein_vr, EKSIG 2023, Article_01_wlm (2021/2023).
 2. Webbvy på meguru: klon `H:\agents\wlm_okf_webb\wlm-okf`, `.env` med OKF_NYCKEL som Michael skriver själv, `docker compose up -d`, schemalagd uppgift `WLM-OKF-synk` (synka.ps1).
