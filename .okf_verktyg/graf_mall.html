@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WLM: OKF-graf</title>
+<style>
+  :root { --bg:#f6f4ef; --ink:#1d1d1b; --mute:#6b6862; --line:#d9d5cc;
+          --dok:#3d5a80; --mas:#7a4e8c; --pla:#b5523b; --met:#5b7f4a; --luc:#9a8c2f; --fik:#7a4e8c; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink);
+              font:15px/1.5 Georgia, "Iowan Old Style", serif; }
+  #wrap { display:grid; grid-template-columns: 1fr 420px; height:100vh; }
+  #stage { position:relative; overflow:hidden; }
+  canvas { display:block; width:100%; height:100%; cursor:grab; }
+  header { position:absolute; top:16px; left:20px; right:20px; pointer-events:none; }
+  header h1 { font-size:20px; margin:0; font-weight:normal; letter-spacing:.01em; }
+  header p { margin:2px 0 0; color:var(--mute); font-size:13px; font-family:system-ui,sans-serif; }
+  #filters { position:absolute; bottom:16px; left:20px; font:13px system-ui,sans-serif; display:flex; gap:14px; flex-wrap:wrap; }
+  #filters label { display:flex; align-items:center; gap:6px; cursor:pointer; }
+  .sw { width:12px; height:12px; border-radius:50%; display:inline-block; }
+  #legend { position:absolute; bottom:44px; left:20px; font:12px system-ui,sans-serif; color:var(--mute); }
+  aside { border-left:1px solid var(--line); overflow:auto; padding:22px 26px; background:#fbfaf7; }
+  aside h2 { font-size:22px; font-weight:normal; margin:0 0 4px; }
+  .meta { font:12px system-ui,sans-serif; color:var(--mute); margin-bottom:14px; display:flex; flex-wrap:wrap; gap:6px; }
+  .pill { border:1px solid var(--line); border-radius:999px; padding:1px 8px; }
+  .body h3 { font-size:15px; margin:18px 0 4px; font-family:system-ui,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--mute); }
+  .body blockquote { margin:10px 0; padding-left:12px; border-left:3px solid var(--fik); font-style:italic; }
+  .body table { border-collapse:collapse; font:13px system-ui,sans-serif; margin:8px 0; }
+  .body td,.body th { border:1px solid var(--line); padding:3px 6px; text-align:left; }
+  .body a { color:var(--dok); cursor:pointer; text-decoration:underline; text-decoration-thickness:1px; }
+  .body .fn { font-size:12px; color:var(--mute); font-family:system-ui,sans-serif; }
+  .body sup { font-size:10px; color:var(--mute); }
+  #search { width:100%; padding:7px 10px; border:1px solid var(--line); background:#fff; font:14px system-ui,sans-serif; margin-bottom:18px; }
+  .btn { font:13px system-ui,sans-serif; padding:6px 12px; border:1px solid var(--ink); background:#fff; cursor:pointer; border-radius:4px; }
+  .btn.ok { background:var(--met); border-color:var(--met); color:#fff; }
+  #approvals { position:absolute; top:16px; right:20px; font:13px system-ui,sans-serif; display:flex; gap:8px; align-items:center; }
+  .bild { width:100%; border:1px solid var(--line); margin:4px 0 10px; background:#fff; }
+  .val { display:flex; gap:6px; flex-wrap:wrap; margin:6px 0 10px; }
+  .tags label { display:block; font:13px system-ui,sans-serif; }
+  .hint { color:var(--mute); font-family:system-ui,sans-serif; font-size:13px; }
+  @media (max-width: 900px) { #wrap { grid-template-columns:1fr; grid-template-rows: 60vh 40vh; } aside { border-left:0; border-top:1px solid var(--line);} }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div id="stage">
+    <canvas id="c"></canvas>
+    <header><h1>WLM · Wandering Landscape Machine · kunskapsgraf</h1><p>OKF-bundle som graf. Klicka på en nod; dra för att flytta.</p></header>
+    <div id="legend">Fylld nod: granskad av människa · ring: maskinbekräftad · streckad ring: overifierad · lucka med svart prick: fylld med ditt bud</div>
+    <div id="filters"></div>
+    <div id="tid" style="position:absolute;bottom:70px;left:20px;right:20px;font:12px system-ui,sans-serif;color:var(--mute);display:flex;gap:10px;align-items:center">
+      <span>Skrivprocessen:</span><input type="range" id="tidr" min="0" max="0" value="0" style="flex:1"><span id="tidl"></span>
+      <label><input type="checkbox" id="visers" checked> visa ersatta</label></div>
+    <div id="approvals"><span id="acount"></span><button class="btn" id="export">Kopiera godkännanden</button></div>
+  </div>
+  <aside>
+    <input id="search" placeholder="Sök i bundlen …">
+    <div id="panel"><p class="hint">Fem register: dokumentation (blått), maskin (lila), plats (rött), metod (grönt), luckor (gult).
+    Maskin-registret håller isär maskinens namn och versioner, fysiska och digitala. Plats är platsen som material, inte bara som lokal.</p>
+    <p class="hint">Det som inte har Michaels granskning är utkast.</p></div>
+  </aside>
+</div>
+<script>
+const DATA = /*DATA*/null;
+const COL = {dokumentation:'--dok', maskin:'--mas', plats:'--pla', metod:'--met', lucka:'--luc'};
+const NAMN = {dokumentation:'Dokumentation', maskin:'Maskinen', plats:'Platser', metod:'Metod och tolkning', lucka:'Luckor'};
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+let W, H, dpr = window.devicePixelRatio || 1;
+function size(){ const r = cv.getBoundingClientRect(); W=r.width; H=r.height; cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); }
+window.addEventListener('resize', size); size();
+
+const byId = {}; DATA.nodes.forEach((n,i)=>{ byId[n.id]=n; const a=i*2.399; n.x=W/2+Math.cos(a)*(40+i*4); n.y=H/2+Math.sin(a)*(40+i*4); n.vx=0; n.vy=0;
+  n.deg = 0; });
+const L = DATA.links.filter(l=>byId[l.s]&&byId[l.t]); L.forEach(l=>{byId[l.s].deg++; byId[l.t].deg++;});
+const show = {dokumentation:true, maskin:true, plats:true, metod:true, lucka:true};
+const F = document.getElementById('filters');
+Object.keys(NAMN).forEach(k=>{ const lab=document.createElement('label');
+  lab.innerHTML=`<input type="checkbox" checked><span class="sw" style="background:var(${COL[k]})"></span>${NAMN[k]}`;
+  lab.querySelector('input').onchange=e=>{show[k]=e.target.checked; heat=1;}; F.appendChild(lab); });
+if (DATA.nodes.some(n=>n.type==='Bild')) { const lab=document.createElement('label');
+  lab.innerHTML='<input type="checkbox" checked><span class="sw" style="border-radius:2px;background:#888"></span>Bilder';
+  lab.querySelector('input').onchange=e=>{show2.bild=e.target.checked; heat=1;}; F.appendChild(lab); }
+const DAGAR=[...new Set(DATA.nodes.map(n=>(n.at||'').slice(0,10)).filter(Boolean))].sort();
+let tidIx=DAGAR.length-1, visErs=true;
+const vis = n => show[n.reg] !== false && (n.type!=='Bild' || show2.bild) && (!n.at || n.at.slice(0,10)<=DAGAR[tidIx]) && (visErs || n.status!=='deprecated');
+let sel = null, heat = 1, hit = null, drag = null, moved = false;
+const KEY='wlm-okf-godkannanden';
+let god = {}; try { god = JSON.parse(localStorage.getItem(KEY)||'{}'); } catch(e) {}
+function saveGod(){ try{ localStorage.setItem(KEY, JSON.stringify(god)); }catch(e){} updCount(); }
+function updCount(){ const n=Object.keys(god).length; document.getElementById('acount').textContent = n ? n+' godkända här' : ''; }
+const G = id => { const g=god[id]; return !g ? null : (typeof g==='string' ? {at:g, val:'ok'} : g); };
+const effTier = n => G(n.id) ? 'vald av dig (ej sparad än)' : n.tier;
+const show2 = {bild:true};
+
+function step(){
+  const N = DATA.nodes.filter(vis);
+  for (let i=0;i<N.length;i++) for (let j=i+1;j<N.length;j++){ const a=N[i], b=N[j];
+    let dx=a.x-b.x, dy=a.y-b.y, d2=dx*dx+dy*dy+.01; const f=1800/d2; const d=Math.sqrt(d2);
+    a.vx+=dx/d*f; a.vy+=dy/d*f; b.vx-=dx/d*f; b.vy-=dy/d*f; }
+  L.forEach(l=>{ const a=byId[l.s], b=byId[l.t]; if(!vis(a)||!vis(b)) return;
+    const dx=b.x-a.x, dy=b.y-a.y, d=Math.sqrt(dx*dx+dy*dy)+.01, k=(d-90)*0.012;
+    a.vx+=dx/d*k; a.vy+=dy/d*k; b.vx-=dx/d*k; b.vy-=dy/d*k; });
+  N.forEach(n=>{ n.vx+=(W/2-n.x)*0.0016; n.vy+=(H/2-n.y)*0.0016;
+    if(n===drag) return; n.x+=n.vx*heat; n.y+=n.vy*heat; n.vx*=.55; n.vy*=.55; });
+  heat=Math.max(.02, heat*.995);
+}
+function r(n){ return 5+Math.sqrt(n.deg)*2.2; }
+function draw(){
+  ctx.clearRect(0,0,W,H);
+  const nb = new Set(); if(sel) L.forEach(l=>{ if(l.s===sel.id) nb.add(l.t); if(l.t===sel.id) nb.add(l.s); });
+  L.forEach(l=>{ const a=byId[l.s], b=byId[l.t]; if(!vis(a)||!vis(b)) return;
+    const on = sel && (a===sel||b===sel);
+    ctx.strokeStyle = on ? '#1d1d1b' : (l.k==='källa' ? 'rgba(61,90,128,.35)' : 'rgba(0,0,0,.12)');
+    ctx.lineWidth = on ? 1.4 : 1; ctx.setLineDash(l.k==='källa'?[]:[3,3]);
+    ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke(); });
+  ctx.setLineDash([]);
+  DATA.nodes.forEach(n=>{ if(!vis(n)) return; const c=css(COL[n.reg]||'--mute'); const rr=r(n);
+    const dim = (sel && n!==sel && !nb.has(n.id));
+    const fresh = n.at && n.at.slice(0,10)===DAGAR[tidIx];
+    ctx.globalAlpha = dim ? .25 : (n.status==='deprecated' ? .35 : 1);
+    ctx.beginPath(); if(n.type==='Bild') ctx.rect(n.x-rr,n.y-rr,2*rr,2*rr); else ctx.arc(n.x,n.y,rr,0,7);
+    const g=G(n.id); if(n.synl==='bort' || (g&&g.val==='bort')) ctx.globalAlpha=Math.min(ctx.globalAlpha,.3);
+    if(n.tier==='granskad av människa' || g){ ctx.fillStyle=c; ctx.fill(); }
+    else { ctx.fillStyle='#fbfaf7'; ctx.fill(); ctx.strokeStyle=c; ctx.lineWidth=2.2;
+      ctx.setLineDash(n.tier==='overifierad'?[2.5,2.5]:[]); ctx.stroke(); ctx.setLineDash([]); }
+    if(n.type==='Lucka' && n.ls==='fylld'){ ctx.beginPath(); ctx.arc(n.x,n.y,Math.max(2,rr*.45),0,7); ctx.fillStyle='#1d1d1b'; ctx.fill(); }
+    if(fresh && DAGAR.length>1){ ctx.beginPath(); ctx.arc(n.x,n.y,rr+3,0,7); ctx.strokeStyle='rgba(181,82,59,.6)'; ctx.lineWidth=1; ctx.stroke(); }
+    if(n===sel){ ctx.beginPath(); ctx.arc(n.x,n.y,rr+5,0,7); ctx.strokeStyle='#1d1d1b'; ctx.lineWidth=1; ctx.stroke(); }
+    if(!dim && (n.deg>3 || n===sel || nb.has(n.id) || n===hit)){
+      ctx.fillStyle='#1d1d1b'; ctx.font='12px system-ui,sans-serif'; ctx.fillText(n.title, n.x+rr+4, n.y+4); }
+    ctx.globalAlpha=1; });
+}
+function loop(){ step(); draw(); requestAnimationFrame(loop); } loop();
+
+
+function at(e){ const b=cv.getBoundingClientRect(), x=e.clientX-b.left, y=e.clientY-b.top;
+  let best=null, bd=1e9; DATA.nodes.forEach(n=>{ if(!vis(n)) return; const d=Math.hypot(n.x-x,n.y-y); if(d<r(n)+6&&d<bd){bd=d;best=n;} }); return [best,x,y]; }
+cv.onmousedown=e=>{ const [n]=at(e); drag=n; moved=false; };
+cv.onmousemove=e=>{ const [n,x,y]=at(e); hit=n; cv.style.cursor=n?'pointer':'grab'; if(drag){ drag.x=x; drag.y=y; moved=true; heat=Math.max(heat,.3);} };
+cv.onmouseup=e=>{ if(drag&&!moved) open(drag); drag=null; };
+
+const stamp = () => new Date().toISOString().replace(/\.\d+Z$/,'Z');
+function bildval(n){ const g=G(n.id); const tags = g&&g.tags ? g.tags : (n.tg || n.tf);
+  const alla=[...new Set([...(n.tf||[]), ...(n.tg||[]), ...DATA.nodes.filter(m=>m.type==='Verk').map(m=>m.title)])];
+  const b=(v,t)=>`<button class="btn ${g&&g.val===v?'ok':''}" data-val="${v}">${g&&g.val===v?'✓ ':''}${t}</button>`;
+  return `<div class="hint">Nu: ${esc(n.synl||'förslag')}. Välj:</div><div class="val">${b('visas','Visas')}${b('referens','Bara referens')}${b('bort','Inte relevant')}</div>
+   ${alla.length?`<div class="tags hint">Taggar som skrivs in i bildfilen:${alla.map(t=>`<label><input type="checkbox" value="${esc(t)}" ${tags.includes(t)?'checked':''}> ${esc(t)}</label>`).join('')}</div>`:'<div class="hint">Inga taggförslag.</div>'}`; }
+function esc(s){ return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+function resolve(from, t){ if(/^[a-z]+:/.test(t)) return null; t=t.split('#')[0];
+  let base = t.startsWith('/') ? [] : from.split('/').slice(1,-1); const parts=t.replace(/^\//,'').split('/');
+  parts.forEach(p=>{ if(p==='..') base.pop(); else if(p&&p!=='.') base.push(p); });
+  let r='/'+base.join('/'); if(t.endsWith('/')) r+='/index.md'; return r; }
+function md(n){
+  const lines=n.body.split('\n'); let out='', tbl=null;
+  const inline = s => esc(s).replace(/\[\^([^\]]+)\](?!:)/g,'<sup>[$1]</sup>')
+     .replace(/\[([^\]]+)\]\(([^)]+)\)/g,(m,a,h)=>{ const p=resolve(n.id,h); return p&&byId[p]?`<a data-go="${p}">${a}</a>`:`<span title="${esc(h)}"><u>${a}</u></span>`; })
+     .replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\*([^*]+)\*/g,'<i>$1</i>').replace(/`([^`]+)`/g,'<code>$1</code>');
+  lines.forEach(l=>{
+    if(/^\|/.test(l)){ if(/^\|[-| ]+\|$/.test(l)) return; tbl=tbl||[]; tbl.push(l.split('|').slice(1,-1)); return; }
+    if(tbl){ out+='<table>'+tbl.map(r=>'<tr>'+r.map(c=>`<td>${inline(c.trim())}</td>`).join('')+'</tr>').join('')+'</table>'; tbl=null; }
+    if(/^!\[/.test(l)) return;
+    if(/^#{1,4} /.test(l)) out+=`<h3>${inline(l.replace(/^#+ /,''))}</h3>`;
+    else if(/^> /.test(l)) out+=`<blockquote>${inline(l.slice(2))}</blockquote>`;
+    else if(/^\[\^/.test(l)) out+=`<div class="fn">${esc(l).replace(/^\[\^([^\]]+)\]:/,'[$1]')}</div>`;
+    else if(/^(\*|\d+\.) /.test(l)) out+=`<div>• ${inline(l.replace(/^(\*|\d+\.) /,''))}</div>`;
+    else if(l.trim()) out+=`<p>${inline(l)}</p>`;
+  });
+  out = out.replace(/<\/p><p>/g,' ');
+  if(tbl) out+='<table>'+tbl.map(r=>'<tr>'+r.map(c=>`<td>${inline(c.trim())}</td>`).join('')+'</tr>').join('')+'</table>';
+  return out;
+}
+function open(n){ sel=n; const P=document.getElementById('panel');
+  const inn = L.filter(l=>l.t===n.id).map(l=>byId[l.s]);
+  P.innerHTML = `<h2>${esc(n.title)}</h2>
+   <div class="meta"><span class="pill" style="border-color:var(${COL[n.reg]})">${NAMN[n.reg]||n.reg}</span>
+   <span class="pill">${esc(n.type)}</span><span class="pill">${effTier(n)}</span><span class="pill">status: ${n.status}</span>
+   <span class="pill">skriven av ${esc(n.gen)}</span></div>
+   ${n.img?`<img class="bild" src="${n.img}" alt="${esc(n.title)}">`:''}
+   ${n.type==='Bild' ? bildval(n) : `<p><button class="btn ${G(n.id)?'ok':''}" id="godbtn">${G(n.id)?'✓ Godkänd (klicka för att ångra)':'Godkänn: jag har läst och det stämmer'}</button></p>`}
+   <p><i>${esc(n.desc)}</i></p><div class="body">${md(n)}</div>
+   ${inn.length?`<div class="body"><h3>Pekas på av</h3>${inn.map(m=>`<div>• <a data-go="${m.id}">${esc(m.title)}</a></div>`).join('')}</div>`:''}
+   ${n.sup?`<p class="hint">Ersatt av <a data-go="${resolve(n.id,n.sup)}">${esc((byId[resolve(n.id,n.sup)]||{}).title||n.sup)}</a></p>`:''}
+   <p class="hint" style="margin-top:20px">${esc(n.id)} · ${esc(n.at||'')}</p>`;
+  const gb=document.getElementById('godbtn'); if(gb) gb.onclick=()=>{ if(god[n.id]) delete god[n.id]; else god[n.id]=stamp(); saveGod(); open(n); };
+  P.querySelectorAll('[data-val]').forEach(b=>b.onclick=()=>{ const g=G(n.id);
+    if(g && g.val===b.dataset.val) delete god[n.id];
+    else god[n.id]={at:stamp(), val:b.dataset.val, tags:[...P.querySelectorAll('.tags input:checked')].map(i=>i.value)};
+    saveGod(); open(n); });
+  P.querySelectorAll('.tags input').forEach(i=>i.onchange=()=>{ const g=G(n.id); if(g&&g.val!=='ok'){ g.tags=[...P.querySelectorAll('.tags input:checked')].map(x=>x.value); god[n.id]=g; saveGod(); } });
+  P.querySelectorAll('[data-go]').forEach(a=>a.onclick=()=>open(byId[a.dataset.go]));
+  document.querySelector('aside').scrollTop=0;
+  try{ history.replaceState(null,'','#'+encodeURIComponent(n.id)); }catch(e){}
+  if(window.efterOppna) window.efterOppna(n, P); }
+updCount();
+(()=>{ const r=document.getElementById('tidr'), l=document.getElementById('tidl'); r.max=Math.max(0,DAGAR.length-1); r.value=tidIx;
+  const upd=()=>{ tidIx=+r.value; const nyc=DATA.nodes.filter(n=>n.at&&n.at.slice(0,10)===DAGAR[tidIx]).length; l.textContent=(DAGAR[tidIx]||'')+(nyc?` · ${nyc} nya/ändrade`:''); heat=Math.max(heat,.5); };
+  r.oninput=upd; upd(); document.getElementById('visers').onchange=e=>{visErs=e.target.checked; heat=1;}; })();
+document.getElementById('export').onclick=async()=>{
+  const ids=Object.keys(god).sort(); if(!ids.length){ alertBox('Inget godkänt ännu.'); return; }
+  const txt='Godkännanden OKF Mobela\n'+ids.map(i=>{ const g=G(i); return `${g.at} ${i} ${g.val}${g.tags?' taggar: '+g.tags.join('; '):''}  (${byId[i]?byId[i].title:''})`; }).join('\n');
+  let ok=false; try{ await navigator.clipboard.writeText(txt); ok=true; }catch(e){}
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'})); a.download='godkannanden_mobela.txt'; a.click();
+  alertBox((ok?'Kopierat och ':'')+'sparat som godkannanden_mobela.txt. Klistra in eller ladda upp i tråden.');
+};
+function alertBox(t){ const P=document.getElementById('panel'); const d=document.createElement('p'); d.className='hint'; d.style.cssText='background:#eef3ea;padding:8px'; d.textContent=t; P.prepend(d); }
+document.getElementById('search').oninput=e=>{ const q=e.target.value.toLowerCase(); if(!q) return;
+  const m=DATA.nodes.find(n=>vis(n)&&(n.title+' '+n.desc+' '+n.body).toLowerCase().includes(q)); if(m) open(m); };
+const franHash=()=>{ const h=decodeURIComponent(location.hash.slice(1)); if(byId[h] && byId[h]!==sel) setTimeout(()=>open(byId[h]),50); };
+if(location.hash) franHash(); window.addEventListener('hashchange', franHash);
+</script>
+<script src="redigera.js"></script>
+</body>
+</html>
