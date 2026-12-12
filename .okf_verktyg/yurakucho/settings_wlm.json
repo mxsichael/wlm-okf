@@ -1,6 +1,6 @@
 {
   "projekt": "wlm",
-  "arkiv": "\\\\desiworld\\mejiro\\wlm",
+  "arkiv": "\\\\desiworld\\wlm",
   "hoppa_over_mappar": ["sound_design", "venv", ".git", "__pycache__", "@eaDir", "#recycle"],
   "rapporter_lokalt": "E:\\agents\\wlm\\reports",
   "rapporter_nas": "\\\\desiworld\\mejiro\\agents_reports_wlm",
