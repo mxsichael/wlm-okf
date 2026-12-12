@@ -1,20 +1,30 @@
 ---
 type: Lucka
-title: "Andreas Siess: Bonn eller Villach?"
-description: "Var arbetar Andreas Siess nu: Bonn, Villach eller båda? Talmanusets två versioner säger olika."
+title: 'Andreas Siess: Bonn eller Villach?'
+description: 'Var arbetar Andreas Siess nu: Bonn, Villach eller båda?'
 status: draft
-tags: [lucka]
-generated: {by: "claude/opus-5.5", at: "2026-12-12T09:30:00Z"}
+generated:
+  by: claude/opus-5.5
+  at: '2026-12-12T10:45:00Z'
 x-wlm-register: lucka
+tags:
+- lucka
 x-wlm-lucka-status: oppen
-x-wlm-lucktext: "Var arbetar Andreas Siess nu: Bonn, Villach eller båda? Talmanusets två versioner säger olika."
+x-wlm-lucktext: 'Var arbetar Andreas Siess nu: Bonn, Villach eller båda?'
+sources:
+- id: inbj22
+  resource: H:\wlm\Invitation letter Andreas Siess H-BRS Germany-July 2022.pdf
+  title: Invitation letter Andreas Siess, juli 2022
+- id: linkoping
+  resource: H:\wlm\_google_drive\WLM\Linköping\Text for Linköping audiovisual symposium.docx
+  title: Text for Linköping audiovisual symposium
 ---
 
 # Fråga
-Var arbetar Andreas Siess nu: Bonn, Villach eller båda? Talmanusets två versioner säger olika.
+Var arbetar Andreas Siess nu: Bonn, Villach eller båda?
 
 # Varför
-Den ena versionen av talmanuset nämner Bonn, den andra Bonn och Villach i samma mening; meningen går att läsa på två sätt.
+Talmanusets två versioner säger olika. Inbjudan 2022 och Vita ladan-texterna 2026 säger Hochschule Bonn-Rhein-Sieg; texten till Linköpingssymposiet (nov 2026) säger Carinthia University of Applied Sciences, Österrike.
 
 # Svar
 *Inte besvarat.*
