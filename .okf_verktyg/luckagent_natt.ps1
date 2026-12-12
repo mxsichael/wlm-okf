@@ -3,7 +3,7 @@
 # Klon: E:\agents\wlm-okf (git-inloggning via Git Credential Manager; ingen nyckel i den här filen).
 $ErrorActionPreference = "Continue"
 $repo  = "E:\agents\wlm-okf"
-$arkiv = "\\desiworld\mejiro\wlm"          # NAS-spegeln av H:\wlm på meguru (justera om sökvägen blir en annan)
+$arkiv = "\\desiworld\wlm"          # NAS-spegeln av H:\wlm på meguru (justera om sökvägen blir en annan)
 $py    = "E:\agents\venv\Scripts\python.exe"
 $rap   = "E:\agents\wlm\reports"
 New-Item -ItemType Directory -Force $rap | Out-Null

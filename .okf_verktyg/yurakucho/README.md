@@ -22,7 +22,7 @@ Inloggad på yurakucho: `powershell -NoProfile -ExecutionPolicy Bypass -File ins
 Skriptet skriver inte över något som finns och visar vad som saknas.
 
 ## Arkivet
-`arkiv` i configen är `\\desiworld\mejiro\wlm`, alltså Synology-spegeln av `H:\wlm` på meguru
+`arkiv` i configen är `\\desiworld\wlm`, alltså Synology-spegeln av `H:\wlm` på meguru
 (envägs, "endast uppladdning", ta inte bort på NAS). Den finns inte ännu (2026-12-12). Tills den finns avbryter agenterna
 med ett meddelande i loggen och gör ingenting. Vill du hellre peka på en annan sökväg: ändra `arkiv` i configen.
 
