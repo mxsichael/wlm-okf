@@ -1,18 +1,18 @@
 ---
 type: Plats
 title: Kulturkvarteret, Kristianstad
-description: Plats där Skopéin VR testades.
+description: 'Kulturkvarteret i Kristianstad (lilla salen): publiktest av Skopéin VR den 16 september 2025.'
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-12T11:00:00Z'
+  at: '2026-12-12T10:45:00Z'
 x-wlm-register: plats
 sources:
-- id: fb_kk
-  resource: H:\wlm\_google_drive\WLM\skopein_vr\Feedback Kulturkvarteret Kristianstad.docx
-  title: Feedback Kulturkvarteret Kristianstad (Skopéin VR)
+- id: tjorn
+  resource: H:\wlm\wlm\Tjörendala_Kulturkvarteret.pdf
+  title: Bekräftelser Tjörnedala konsthall och Kulturkvarteret
 ---
 
-Testanteckningar finns i Feedback Kulturkvarteret Kristianstad.[^fb_kk] Verk: [Skopéin VR](../verk/skopein-vr.md).
+Publiktest av [Skopéin VR](../verk/skopein-vr.md) i lilla salen den 16 september 2025, i samarbete med Kulturkvarteret.[^tjorn]
 
-[^fb_kk]: Feedback Kulturkvarteret Kristianstad.
+[^tjorn]: Bekräftelser Tjörnedala konsthall och Kulturkvarteret.

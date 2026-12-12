@@ -1,9 +1,11 @@
 # Maskinen: namn och versioner
 
-* [MIDI-verktyget (skugga till ljud)](midi-verktyget.md) - Programvaran som läser skuggbilden och skickar den som MIDI till en synt; Andis prototyp för flera MIDI-kanaler samtidigt (januari 2025).
-* [Den motoriserade rolodexen](rolodex.md) - En kortkarusell som en Arduino slumpmässigt vrider till nya lägen, så att projektets referenser visas ett kort i taget.
-* [Shadow palettes](shadow-palettes.md) - Två skulpturer som samlar alla silhuetter projektet använt; härifrån flyttas silhuetterna in i skuggmaskinen.
-* [Skuggmätningsinstrumentet](skuggmatningsinstrument.md) - Instrument som mäter ljusets vinklar och avstånd för att hitta var ljuset ger de mest intressanta skuggorna.
+* [Iteration 1: den fysiska modellen](iteration-1-fysisk-modell.md) - Den första haptiska modellen av maskinen, framställd genom 3D-utskrift ur den virtuella prototypen.
+* [Iteration 1: den virtuella maskinen](iteration-1-virtuell-maskin.md) - Första maskinen (2020–2022): en riggad 3D-modell med 48 objekt på tre ringar, sex rörliga ljus och en skiva; formade berg ur skuggor.
+* [Iteration 2: den fysiska maskinen](iteration-2-fysisk-maskin.md) - Den fysiska skuggmaskinen i iteration 2: en låda på 120 × 120 × 120 cm med tre ringar, 31 silhuetter, ljus och kamera.
+* [Iteration 2: Shadowscape Chronicles](iteration-2-shadowscape-chronicles.md) - Andra iterationen (2023–): maskinen som instrument, med 31 silhuetter på tre ringar, i en virtuell och en fysisk version.
+* [Iteration 2: den virtuella maskinen](iteration-2-virtuell-maskin.md) - Den virtuella versionen av iteration 2, byggd i Modo (och Blender), med datorskärm och MIDI-gränssnitt i utställningen.
+* [Den motoriserade rolodexen](motoriserad-rolodex.md) - En kortkarusell som en Arduino vrider slumpmässigt, så att projektets referenser träder fram ett kort i taget.
+* [Musikmaskinen (SoundScapes)](musikmaskinen.md) - Kameran över skivan läser skuggbilden i realtid och gör den till MIDI för syntar: maskinen som instrument.
+* [Skuggmätningsinstrumentet](skuggmatningsinstrumentet.md) - Ett instrument som mäter ljusets vinklar och avstånd för att hitta var ljuset ger de mest intressanta skuggorna.
 * [Umbra Machine](umbra-machine.md) - Den nuvarande maskinen i WLM; en skuggmaskin vars skuggbild läses av en kamera och blir ljud.
-* [The Wandering Landscape Machine, iteration 1](wlm-iteration-1.md) - Första maskinen (från 2020): tre roterande ringar med enkla geometriska former som kastar skuggor på en skiva; skuggbilder blir höjdkartor, 3D-geometri och 3D-utskrifter.
-* [WLM iteration 2](wlm-iteration-2.md) - Andra iterationen (från 2023, pågående 2026): 31 mer artikulerade silhuetter i tre skalor på tre ringar, fysisk och virtuell, med skuggbilden läst som ljud.

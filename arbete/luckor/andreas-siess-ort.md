@@ -1,36 +1,30 @@
 ---
 type: Lucka
 title: 'Andreas Siess: Bonn eller Villach?'
-description: 'Var arbetar Andreas Siess nu: Bonn, Villach eller båda? Talmanusets två versioner säger olika.'
+description: 'Var arbetar Andreas Siess nu: Bonn, Villach eller båda?'
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-12T11:00:00Z'
+  at: '2026-12-12T10:45:00Z'
+x-wlm-register: lucka
 tags:
 - lucka
-x-wlm-register: lucka
 x-wlm-lucka-status: oppen
-x-wlm-lucktext: 'Var arbetar Andreas Siess nu: Bonn, Villach eller båda? Talmanusets två versioner säger olika.'
+x-wlm-lucktext: 'Var arbetar Andreas Siess nu: Bonn, Villach eller båda?'
 sources:
-- id: lkp
+- id: inbj22
+  resource: H:\wlm\Invitation letter Andreas Siess H-BRS Germany-July 2022.pdf
+  title: Invitation letter Andreas Siess, juli 2022
+- id: linkoping
   resource: H:\wlm\_google_drive\WLM\Linköping\Text for Linköping audiovisual symposium.docx
-  title: 'Report from the Shadowlands: Media Art as Science Communication of the Humanities (Linköping 2026)'
-- id: utst_en
-  resource: H:\wlm\_google_drive\WLM\Report from the Shadowlands eng.docx
-  title: Report from the Shadowlands, utställningstext (engelska)
+  title: Text for Linköping audiovisual symposium
 ---
 
 # Fråga
-Var arbetar Andreas Siess nu: Bonn, Villach eller båda? Talmanusets två versioner säger olika.
+Var arbetar Andreas Siess nu: Bonn, Villach eller båda?
 
 # Varför
-Den ena versionen av talmanuset nämner Bonn, den andra Bonn och Villach i samma mening; meningen går att läsa på två sätt.
-
-# Underlag
-Linköpingstexten (november 2026) anger "Carinthia University of Applied Sciences, Austria" (som har campus i Villach) och "Andreas Siess (Germany/Austria)".[^lkp] Hochschule Bonn-Rhein-Sieg står bland stödjarna för Vita ladan 2026.[^utst_en]
-
-[^lkp]: Linköpingstexten.
-[^utst_en]: Utställningstexten.
+Talmanusets två versioner säger olika. Inbjudan 2022 och Vita ladan-texterna 2026 säger Hochschule Bonn-Rhein-Sieg; texten till Linköpingssymposiet (nov 2026) säger Carinthia University of Applied Sciences, Österrike.
 
 # Svar
 *Inte besvarat.*

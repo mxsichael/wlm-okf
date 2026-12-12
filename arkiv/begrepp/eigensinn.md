@@ -1,32 +1,31 @@
 ---
-type: Begrepp
+type: Metod
 title: Eigensinn
-description: 'Maskinens egen vilja och motsträvighet: det som kommer tillbaka är sällan det man avsåg, och just därför blir avvikelserna material.'
+description: 'Maskinens egen riktning: det som återvänder är sällan det man avsåg, och avvikelserna blir råmaterial.'
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-12T11:00:00Z'
+  at: '2026-12-12T10:45:00Z'
 x-wlm-register: metod
 x-wlm-rost: gemensam
-x-wlm-pastaende: dokument
 sources:
-- id: utst_en
-  resource: H:\wlm\_google_drive\WLM\Report from the Shadowlands eng.docx
-  title: Report from the Shadowlands, utställningstext (engelska)
-- id: press
-  resource: H:\wlm\_google_drive\WLM\vita ladan press_webb\Vita_ladan Material socialamedier_press\report_from_the_shadowlands_presstext_galleri.md.docx
-  title: Report from the Shadowlands, presstext (galleri)
+- id: utsttext
+  resource: H:\wlm\_google_drive\WLM\WLM\vita ladan press_webb\Report from the Shadowlands – utställningstext (EN_SV) UPPDATERAD.docx
+  title: Report from the Shadowlands, utställningstext (EN/SV), 2026-05-16
 - id: kap2
   resource: H:\wlm\_google_drive\WLM\Book chapter the willful machine HKR\2. From Self-Will to Self-Direction.docx
-  title: 'The willful machine, kap. 2: From Self-Will to Self-Direction'
+  title: The willful machine, kap. 2
+- id: kap1
+  resource: H:\wlm\_google_drive\WLM\Book chapter the willful machine HKR\1. When the Machine Answers Back.docx
+  title: The willful machine, kap. 1
 ---
 
-Utställningstexten: "a resistance that we, as artists and researchers, call Eigensinn—a willfulness or idiosyncratic agency".[^utst_en] Presstexten: "en inneboende vilja och motsträvighet".[^press]
+Utställningstexterna: maskinerna är byggda med "a measure of Eigensinn — a wilfulness and stubbornness of their own".[^utsttext]
+Bokkapitlet hämtar begreppet från historikern Alf Lüdtke (Eigen-Sinn) och skärper det med Negt/Kluge och Giaco Schiesser; det betyder inte en vilja i maskinen utan den produktiva riktning som uppstår ur material, beräkning och tolkning.[^kap2]
+Kapitel 1 frågar vad som händer om Eigensinn inte behandlas som en störning utan odlas.[^kap1]
 
-Bokkapitlet lånar begreppet från historikern Alf Lüdtke (*Eigen-Sinn* hos tyska industriarbetare): ett eget utrymme för perception, tolkning och handling inom givna villkor, som inte är motstånd och kan samexistera med lydnad. Två saker förs över till maskinen: att arbeta inom en begränsad konfiguration och ändå tolka om den, och att Eigensinn inte är opposition.[^kap2]
+Se [The willful machine](../../utflode/the-willful-machine.md) och [KHT-modellen](kht-modellen.md).
 
-Används i: [The willful machine](../../utflode/the-willful-machine.md), [Report from the Shadowlands](../utstallningar/report-from-the-shadowlands.md).
-
-[^utst_en]: Utställningstexten, tredje stycket.
-[^press]: Presstexten, lång variant.
+[^utsttext]: Report from the Shadowlands, utställningstext, engelska versionen.
 [^kap2]: The willful machine, kap. 2.
+[^kap1]: The willful machine, kap. 1.

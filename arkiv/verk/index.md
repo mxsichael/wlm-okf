@@ -1,4 +1,6 @@
-# arkiv/verk
+# Verk
 
-* [Skopéin VR](skopein-vr.md) - VR-version av Skopéin där besökaren kliver in i kyrkan i Karlsruhe; testad på IAC i Malmö, Kulturkvarteret i Kristianstad och Tjörnedala konsthall, med Capgemini.
-* [Skopéin](skopein.md) - Beställt platsspecifikt verk: 120 sekunders animation projicerad 8 × 8 m i Evangelische Stadtkirche am Marktplatz, Karlsruhe, slutet av augusti–september 2022.
+* [Shadow palettes](shadow-palettes.md) - Två skulpturer som samlar alla silhuetter projektet använt; härifrån ställs och programmeras skuggmaskinen.
+* [Shadowforming: akvarellerna](shadowforming-akvareller.md) - Akvareller i kolbaserad färg på runda paneler, där maskinens skiva flyttats till papper; kolteckningar av silhuetterna.
+* [Skopéin VR](skopein-vr.md) - Skopéin gjort till en VR-miljö tillsammans med Capgemini i Malmö; publiktestat 2025 på IAC, Kulturkvarteret och Tjörnedala konsthall.
+* [Skopéin (Stadtkirche Karlsruhe, 2022)](skopein.md) - Platsspecifik animation om nya bilder av himlen, projicerad i Stadtkirche i Karlsruhe 2022; färger och figurer gjorda med maskinen.

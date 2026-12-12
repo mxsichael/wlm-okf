@@ -6,4 +6,4 @@
 * [Personer](personer/)
 * [Platser](platser/)
 * [Utställningar och visningar](utstallningar/)
-* [arkiv/verk](verk/)
+* [Verk](verk/)

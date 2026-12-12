@@ -1,28 +1,27 @@
 ---
-type: Begrepp
+type: Metod
 title: KHT-modellen (Knowledge Horizon Trajectory)
-description: Ett cirkulärt fält med den aktuella uppställningen i mitten; varje prob ritas som en bana utåt och klassas mot kunskapshorisonten.
+description: 'En modell som ritar varje probe som en trajektoria ut från maskinens nuvarande kunskapshorisont: inom, vid eller bortom horisonten.'
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-12T11:00:00Z'
+  at: '2026-12-12T10:45:00Z'
 x-wlm-register: metod
 x-wlm-rost: gemensam
-x-wlm-pastaende: dokument
 sources:
-- id: lkp
-  resource: H:\wlm\_google_drive\WLM\Linköping\Text for Linköping audiovisual symposium.docx
-  title: 'Report from the Shadowlands: Media Art as Science Communication of the Humanities (Linköping 2026)'
-- id: salen
-  resource: H:\wlm\Ansökan_salen_stiftelsen.odt
-  title: Ansökan till Salénstiftelsen
+- id: kap3
+  resource: H:\wlm\_google_drive\WLM\WLM\Book chapter the willful machine HKR\3. The Knowledge Horizon Trajectory Model.docx
+  title: The willful machine, kap. 3
+- id: kht
+  resource: H:\wlm\KHT Tangles, Borders and Dual Outcomes.pdf
+  title: 'KHT: Tangles, Borders and Dual Outcomes (2026-10-02)'
 ---
 
-Från EKSIG 2023: "a circular field with the current assembly at its gravitational centre, probes drawn as trajectories outward, classified as confirming the knowledge horizon, exceeding it, opening negative space, or hitting hard constraints".[^lkp] Ansökan: banorna ska "bekräfta det känt kända, markera ut det okänt kända och det känt okända och peka i riktning mot det okänt okända".[^salen]
+I mitten står maskinens nuvarande konfiguration och den kunskapshorisont som finns just då; varje probe ritas som en linje ut från mitten och hamnar inom, vid eller bortom horisonten. Zonen bestäms i efterhand.[^kap3]
+Modellen började som ett diagram i ett möte och fanns i embryonal form redan i EKSIG-artikeln 2023.[^kap3][^kht]
+I oktober 2026 utvecklade Michael den med "tangle"-begreppet (Cartwright m.fl.), begreppet border object och idén om två utfall: en ny kunskapsbärande process och ett konstobjekt.[^kht]
 
-Projektbeskrivningen för Skopéin VR använder en annan artikulering (horisontell utforskning, vertikal integration, diagonal validering, sfärisk syntes).[^lkp]
+Hör ihop med [probing](probing.md) och [Eigensinn](eigensinn.md). Se [KHT-anteckningen 2026-10-02](../../dokumentation/2026-10-02-kht-tangles.md).
 
-Från: [EKSIG 2023](../dokument/eksig-2023-new-patterns-of-prototyping.md). Används i: [The willful machine](../../utflode/the-willful-machine.md), [Linköping 2026](../../utflode/linkoping-2026-report-from-the-shadowlands.md). Se även [probing](probing.md).
-
-[^lkp]: Linköpingstexten, avsnittet om KHT och not om EKSIG.
-[^salen]: Ansökan till Salénstiftelsen, figur 3.
+[^kap3]: The willful machine, kap. 3.
+[^kht]: KHT: Tangles, Borders and Dual Outcomes, "Why this note".

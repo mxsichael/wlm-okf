@@ -80,7 +80,7 @@ for rel, (fm, body) in concepts.items():
 # ---------- index.md per katalog ----------
 TITLES = {"": "WLM, Wandering Landscape Machine", "arkiv": "Arkivet: det som finns", "arkiv/maskiner": "Maskinen: namn och versioner",
           "arkiv/utstallningar": "Utställningar och visningar", "arkiv/platser": "Platser", "arkiv/personer": "Personer",
-          "arkiv/dokument": "Dokument i arkivet", "arkiv/begrepp": "Begrepp",
+          "arkiv/dokument": "Dokument i arkivet", "arkiv/verk": "Verk", "arkiv/begrepp": "Begrepp",
           "dokumentation": "Forskningsdokumentation: löpande poster", "utflode": "Utflöden: artiklar, kapitel, katalogtexter, talmanus",
           "utflode/versioner": "Textversioner", "arbete": "Arbetet: luckor, bud, påståenden", "arbete/luckor": "Luckor",
           "arbete/bud": "Bud: Michaels svar på luckor", "arbete/pastaenden": "Påståenden", "arbete/anteckningar": "Anteckningar",

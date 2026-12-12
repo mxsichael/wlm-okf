@@ -1,44 +1,39 @@
 ---
 type: Verk
-title: Skopéin
-description: 'Beställt platsspecifikt verk: 120 sekunders animation projicerad 8 × 8 m i Evangelische Stadtkirche am Marktplatz, Karlsruhe, slutet av augusti–september 2022.'
+title: Skopéin (Stadtkirche Karlsruhe, 2022)
+description: Platsspecifik animation om nya bilder av himlen, projicerad i Stadtkirche i Karlsruhe 2022; färger och figurer gjorda med maskinen.
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-12T11:00:00Z'
+  at: '2026-12-12T10:45:00Z'
 x-wlm-register: dokumentation
-x-wlm-rost: gemensam
-x-wlm-pastaende: dokument
 sources:
-- id: eksig
-  resource: H:\wlm\_google_drive\WLM\Iteration_01\EKSIG Conference 2023\camera_ready_edit_EKSIG2023.docx
-  title: New patterns of prototyping (EKSIG 2023, camera ready)
-- id: salen
-  resource: H:\wlm\Ansökan_salen_stiftelsen.odt
-  title: Ansökan till Salénstiftelsen
-- id: hj
+- id: heavenly
   resource: H:\wlm\_google_drive\WLM\Iteration_01\heavenly_j\heavenly j text.docx
   title: heavenly j text
-- id: utst_en
-  resource: H:\wlm\_google_drive\WLM\Report from the Shadowlands eng.docx
-  title: Report from the Shadowlands, utställningstext (engelska)
+- id: shadowscape
+  resource: H:\wlm\_google_drive\WLM\Iteration_02\texts\Title_ _Shadowscape Chronicles_ Illuminating the Unseen_ (Iteration 2).docx
+  title: Shadowscape Chronicles (Iteration 2)
 - id: bilder
   resource: H:\wlm\_google_drive\WLM\vita ladan press_webb\Vita_ladan Material socialamedier_press\vad finns på bilderna.docx
-  title: Vad finns på bilderna (bildtexter, Vita ladan)
+  title: Vad finns på bilderna
+- id: talmanus
+  resource: H:\wlm\_google_drive\WLM\Iteration_01\EKSIG Conference 2023\Presentation\wlm_2026.pptx
+  title: wlm_2026, presentation med talmanus i anteckningarna
+- id: besok
+  resource: H:\wlm\_google_drive\WLM\vita ladan press_webb\Vita_ladan Material socialamedier_press\report_from_the_shadowlands_besökarintro.docx
+  title: Report from the Shadowlands, besökarintro
 ---
 
-EKSIG-artikeln: en digital prototyp användes som "instrument" för att ge underlag till installationen, som visades "from late August to September 2022 at the Stadtkirche in Karlsruhe" och undersöker en "Heavenly Jerusalem" genom "an immersive 8m x 8m projection". Projektionen är "a 120-second animation" och tar upp kyrkans färgskala och brutalistiska arkitektur.[^eksig] Ansökan kallar det "ett beställningsverk".[^salen]
+En platsspecifik animation i [Stadtkirche i Karlsruhe](../platser/stadtkirche-karlsruhe.md), om föreställningar om "what is up there".[^heavenly] Projektionen visades i kyrkans 18 meter höga rum.[^shadowscape]
+Referenser: Interstellar, medeltida himmelsbilder, Gerhard Richters kyrkfönster, ornament, ljudet av vingslag, berg och 1800-talets dalmålningar. Maskinen användes för färgskalan och de figurativa elementen.[^heavenly]
+Pressbilden "Projection_skopein_karlsruhe 2022" daterar visningen.[^bilder] Talmanuset: "I slutet av den första iterationen blev vi inbjudna att visa ett verk i Stadtkirche i Karlsruhe".[^talmanus]
+Namnet kommer av grekiskans ord för att se, betrakta, undersöka.[^besok]
 
-Texten om *heavenly j* beskriver referenserna: Interstellar, medeltida himmelsbilder, Gerhard Richters kyrkfönster, ornament, ljudet av vingslag, berg och dalmålningar från 1800-talet, färgskalor från 50- och 60-talen, och att färgskala och figurativa element gjordes med "a machine of our own making, called The Wandering Machine".[^hj]
+Fortsättning: [Skopéin VR](skopein-vr.md). Material i H:\wlm: `heavenly_J\` (med `stargate\`), `skopein\`.
 
-Namnet: grekiskans ord för att se, betrakta, undersöka.[^utst_en] Film och stillbilder visades på [Vita ladan](../utstallningar/report-from-the-shadowlands.md) 2026. En bildtext: "orginalbilden som genererade grunden för Skopein filmen".[^bilder]
-
-Arkivet: `H:\wlm\skopein`, `H:\wlm\heavenly_J` (med `stargate`), `H:\wlm\Exhibition_images\skopein`.
-
-Plats: [Stadtkirche Karlsruhe](../platser/stadtkirche-karlsruhe.md). Byggde på [iteration 1](../maskiner/wlm-iteration-1.md). Vidare: [Skopéin VR](skopein-vr.md).
-
-[^eksig]: EKSIG 2023, "Playful explorations towards a second prototype Skopéin".
-[^salen]: Ansökan till Salénstiftelsen.
-[^hj]: heavenly j text.
-[^utst_en]: Utställningstexten, sista stycket.
+[^heavenly]: heavenly j text.
+[^shadowscape]: Shadowscape Chronicles (Iteration 2), tredje stycket.
 [^bilder]: Vad finns på bilderna.
+[^talmanus]: wlm_2026, anteckningar till bild 17.
+[^besok]: Report from the Shadowlands, besökarintro.
