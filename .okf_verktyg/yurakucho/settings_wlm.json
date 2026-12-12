@@ -1,0 +1,14 @@
+{
+  "projekt": "wlm",
+  "arkiv": "\\\\desiworld\\mejiro\\wlm",
+  "hoppa_over_mappar": ["sound_design", "venv", ".git", "__pycache__", "@eaDir", "#recycle"],
+  "rapporter_lokalt": "E:\\agents\\wlm\\reports",
+  "rapporter_nas": "\\\\desiworld\\mejiro\\agents_reports_wlm",
+  "tillstand": "E:\\agents\\wlm\\state",
+  "bundle": "E:\\agents\\wlm-okf",
+  "python": "E:\\agents\\venv\\Scripts\\python.exe",
+  "ollama": "http://127.0.0.1:11434",
+  "modell": "gemma4:31b",
+  "kallinventering": {"max_filer_per_korning": 400, "max_tecken_per_bit": 6000, "min_likhet": 90},
+  "luckagent": {"max": 5}
+}
