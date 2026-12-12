@@ -156,7 +156,7 @@ Bundlen innehåller maskinens namn och versioner, platser, utställningar, perso
 # ---------- GRANSKA.md ----------
 rows = sorted((fm.get("x-wlm-register", ""), r, fm.get("title", r), tier(fm)) for r, (fm, _) in concepts.items())
 g = ["# Granskningslista", "",
-     "Rutorna här går inte att klicka i. Godkänn i stället i grafen (okf_mobela_graf.html): klicka på en nod, tryck Godkänn, och tryck sedan Kopiera godkännanden. Klistra in texten eller ladda upp filen godkannanden_mobela.txt i tråden, så lägger jag in `verified: {by: human:michael-johansson, at: ...}`. Du kan också skriva vilka du godkänner direkt i tråden.", ""]
+     "Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på meguru, http://192.168.1.81:8091/): klicka på en nod, tryck Godkänn, och tryck sedan Kopiera godkännanden. Klistra in texten eller ladda upp filen godkannanden_wlm.txt i tråden, så lägger jag in `verified: {by: human:michael-johansson, at: ...}`. Du kan också skriva vilka du godkänner direkt i tråden.", ""]
 cur = None
 for reg, r, t, ti in rows:
     if reg != cur:
