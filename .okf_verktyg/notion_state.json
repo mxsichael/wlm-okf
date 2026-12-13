@@ -1,0 +1,400 @@
+{
+ "sidor": {
+  "/_forslag/luckor/andreas-siess-i-villach-vid-vilken-institution.md": {
+   "hash": "8a2314332c04e192",
+   "page": "4356038e-ec23-81f7-984a-fa916c1b828c"
+  },
+  "/_forslag/luckor/hur-paverkar-flytten-till-villach-samarbetet.md": {
+   "hash": "44644cb5e17dfa5c",
+   "page": "4356038e-ec23-8154-a058-df8844a1e337"
+  },
+  "/_forslag/luckor/instrumentet-pa-fondazione-prada-lan-fran-jena.md": {
+   "hash": "32bcaef6164cfec8",
+   "page": "4356038e-ec23-8108-baf4-eba3d08a4844"
+  },
+  "/_forslag/luckor/konferenspappret-fran-audiovisual-symposium-2026.md": {
+   "hash": "54f652e822a41ebe",
+   "page": "4356038e-ec23-8184-87f6-c58179106a10"
+  },
+  "/_forslag/luckor/nar-flyttade-bygget-fran-borrgatan-till-bjarred.md": {
+   "hash": "080fdc0ed8414525",
+   "page": "4356038e-ec23-819e-8909-ee378cbcd035"
+  },
+  "/_forslag/luckor/performance-i-norrkoping-eller-installation-i-loderup.md": {
+   "hash": "f34f51ee3e84aa96",
+   "page": "4356038e-ec23-8114-a646-c78e8eadf20f"
+  },
+  "/_forslag/luckor/var-byggs-och-forvaras-umbra-machine.md": {
+   "hash": "ca50f6942d2ded8c",
+   "page": "4356038e-ec23-8143-b87a-c6ee88c82897"
+  },
+  "/_forslag/luckor/varfor-sag-inventeringen-mapparna-som-tomma.md": {
+   "hash": "050fc8bc5c994555",
+   "page": "4356038e-ec23-813e-ac13-ffec3a5718d0"
+  },
+  "/_forslag/luckor/vem-arrangerade-visningen-i-vita-ladan.md": {
+   "hash": "61079ec2b171731f",
+   "page": "4356038e-ec23-8183-9236-e009539e483f"
+  },
+  "/_forslag/luckor/vilken-variant-av-den-vita-skuggan-hor-till-talmanuset.md": {
+   "hash": "07b2b489e655704c",
+   "page": "4356038e-ec23-81f3-98b8-e32c15b624f8"
+  },
+  "/_forslag/underlag/webb-drive-kopians-undermapp-wlm-wlm-ar-tom.md": {
+   "hash": "a7addbb4971ab150",
+   "page": "4356038e-ec23-814c-a7b2-fe46c5dbf092"
+  },
+  "/_forslag/underlag/webb-maskinens-tidigare-namn.md": {
+   "hash": "83561ee74e05c4f3",
+   "page": "4356038e-ec23-818c-bbfc-d94e7413be8a"
+  },
+  "/_forslag/underlag/webb-nar-och-var-borjade-wlm.md": {
+   "hash": "03150c5e6b9892b2",
+   "page": "4356038e-ec23-814d-aa97-dbf9fe347929"
+  },
+  "/_forslag/underlag/webb-nar-testades-skopein-vr-pa-inter-arts-center.md": {
+   "hash": "ec6b155e77575510",
+   "page": "4356038e-ec23-817e-b8ac-dc2b2e48a417"
+  },
+  "/arbete/bud/andreas-siess-ort-bud1.md": {
+   "hash": "179ea3db5a69efbc",
+   "page": "4356038e-ec23-81ed-86b7-df4ea5d22a6c"
+  },
+  "/arbete/bud/spegelgalvanometern-bud1.md": {
+   "hash": "08e4be8235550498",
+   "page": "4356038e-ec23-812a-9c59-cb7c58e5e62d"
+  },
+  "/arbete/bud/talet-i-loderup-bud1.md": {
+   "hash": "57bf67fb3ec6265b",
+   "page": "4356038e-ec23-819d-97fe-cca4c3a550b1"
+  },
+  "/arbete/bud/tomma-mappar-i-h-wlm-bud1.md": {
+   "hash": "60e1b08c0212030c",
+   "page": "4356038e-ec23-8105-856a-cec7f485c5f7"
+  },
+  "/arbete/bud/vem-byggde-de-fysiska-maskinerna-bud1.md": {
+   "hash": "6b83906470e700e6",
+   "page": "4356038e-ec23-812c-8fa0-ca203acc59c3"
+  },
+  "/arbete/bud/vita-ladan-datum-bud1.md": {
+   "hash": "1bd3f1f42146417c",
+   "page": "4356038e-ec23-81c8-99c1-e7f75d5a7326"
+  },
+  "/arbete/luckor/andreas-siess-ort.md": {
+   "hash": "61c00387c3f384d5",
+   "page": "4356038e-ec23-8176-b832-cd32b8348e20"
+  },
+  "/arbete/luckor/drive-kopians-undermapp.md": {
+   "hash": "0949d0b19756607f",
+   "page": "4356038e-ec23-81cb-ae5a-c0f8cf5b8fc6"
+  },
+  "/arbete/luckor/iac-testdatum.md": {
+   "hash": "8bcd4f7152c8d43e",
+   "page": "4356038e-ec23-8101-8971-e14db452a133"
+  },
+  "/arbete/luckor/maskinens-tidigare-namn.md": {
+   "hash": "52ad98230abd5763",
+   "page": "4356038e-ec23-8170-ab05-e05d735069f6"
+  },
+  "/arbete/luckor/projektets-start.md": {
+   "hash": "3c018ae0ced948c6",
+   "page": "4356038e-ec23-8115-a8c3-f032abf1a84a"
+  },
+  "/arbete/luckor/spegelgalvanometern.md": {
+   "hash": "56bbe24277b95757",
+   "page": "4356038e-ec23-81ad-b4a5-e43a2f5c4a07"
+  },
+  "/arbete/luckor/talet-i-loderup.md": {
+   "hash": "12a0e1cc03147b41",
+   "page": "4356038e-ec23-816f-be77-fb1b89b82295"
+  },
+  "/arbete/luckor/tomma-mappar-i-h-wlm.md": {
+   "hash": "f84a4deb62b88a53",
+   "page": "4356038e-ec23-813e-9c7d-e922d6cce81b"
+  },
+  "/arbete/luckor/vem-byggde-de-fysiska-maskinerna.md": {
+   "hash": "8a96f1e55d857a3b",
+   "page": "4356038e-ec23-818c-91e6-d3de95efe341"
+  },
+  "/arbete/luckor/vita-ladan-datum.md": {
+   "hash": "d56785a9d4bc97d5",
+   "page": "4356038e-ec23-810f-abfe-d64398425c2e"
+  },
+  "/arkiv/begrepp/eigensinn.md": {
+   "hash": "c9e7e4f85f30eab9",
+   "page": "4356038e-ec23-81cd-90fd-df9858aa81cc"
+  },
+  "/arkiv/begrepp/kht-modellen.md": {
+   "hash": "7ccf494d6b768e1d",
+   "page": "4356038e-ec23-81f9-8653-f047b52a8c6f"
+  },
+  "/arkiv/begrepp/mind-wandering.md": {
+   "hash": "a481495759b28724",
+   "page": "4356038e-ec23-8175-a674-ead8328636b1"
+  },
+  "/arkiv/begrepp/probing.md": {
+   "hash": "8f788efc3df626ed",
+   "page": "4356038e-ec23-8109-a226-cbfbf1809cb5"
+  },
+  "/arkiv/begrepp/skuggvarldar.md": {
+   "hash": "564ba9615cb953ba",
+   "page": "4356038e-ec23-81ba-8d9d-c8fc83c12f19"
+  },
+  "/arkiv/begrepp/transformational-stepping.md": {
+   "hash": "aeb54db23affd8f7",
+   "page": "4356038e-ec23-8178-add6-e9205bfd7a88"
+  },
+  "/arkiv/begrepp/wandering-landscape-machine.md": {
+   "hash": "ec22d7742f23bc95",
+   "page": "4356038e-ec23-8194-a29b-e134d7767b9b"
+  },
+  "/arkiv/dokument/ansokan-salenstiftelsen.md": {
+   "hash": "3bb626b62d11a40e",
+   "page": "4356038e-ec23-8152-865e-fc5cd41684a3"
+  },
+  "/arkiv/dokument/article-01-cyberworlds.md": {
+   "hash": "569aebf8afee9090",
+   "page": "4356038e-ec23-8177-b41c-dc5ada5d1663"
+  },
+  "/arkiv/dokument/eksig-2023-artikel.md": {
+   "hash": "26c6c6993a219550",
+   "page": "4356038e-ec23-811b-b228-d8e01b40f72d"
+  },
+  "/arkiv/dokument/inside-landscape-wandering-machine-2021.md": {
+   "hash": "1e2e77dd78e5c113",
+   "page": "4356038e-ec23-8111-9d37-dcea1df558ad"
+  },
+  "/arkiv/dokument/kht-tangles-borders.md": {
+   "hash": "410bc2dfb8902390",
+   "page": "4356038e-ec23-8101-beab-f38c4b2c3f54"
+  },
+  "/arkiv/dokument/linkoping-symposium-text.md": {
+   "hash": "121031f76be78903",
+   "page": "4356038e-ec23-8179-b883-e15cc9db83ca"
+  },
+  "/arkiv/dokument/loi-science-communication-cubed.md": {
+   "hash": "5baf1db23e36bbcd",
+   "page": "4356038e-ec23-8153-8b90-dc43918b8eea"
+  },
+  "/arkiv/dokument/notes-from-meeting-in-bonn-2025.md": {
+   "hash": "a4c7cbab81ea8176",
+   "page": "4356038e-ec23-81d0-b18d-f9f4d95510b4"
+  },
+  "/arkiv/dokument/report-from-the-shadowlands-texter.md": {
+   "hash": "aa40a56b03369b0e",
+   "page": "4356038e-ec23-816f-b36c-e9adeeac63df"
+  },
+  "/arkiv/dokument/research-sketch-wlm.md": {
+   "hash": "381708b9d5e39462",
+   "page": "4356038e-ec23-8115-92e8-c6921904b0cf"
+  },
+  "/arkiv/dokument/shadowscape-chronicles-text.md": {
+   "hash": "d5510eaa739d81c8",
+   "page": "4356038e-ec23-817e-abde-f60533b04e1a"
+  },
+  "/arkiv/dokument/skopein-vr-feedback.md": {
+   "hash": "973d3deb5ed9468c",
+   "page": "4356038e-ec23-813e-b265-d1c3ad05ae6d"
+  },
+  "/arkiv/dokument/the-willful-machine-kapitel.md": {
+   "hash": "bf6c9009cb561c0d",
+   "page": "4356038e-ec23-8125-be40-c3f903969a1c"
+  },
+  "/arkiv/dokument/wlm-2026-presentation.md": {
+   "hash": "acd8ddc36eb5b397",
+   "page": "4356038e-ec23-819c-a890-da1d3209f888"
+  },
+  "/arkiv/maskiner/iteration-1-fysisk-modell.md": {
+   "hash": "f4e66d64f08612fb",
+   "page": "4356038e-ec23-818c-83b6-cc7eea6b9c36"
+  },
+  "/arkiv/maskiner/iteration-1-virtuell-maskin.md": {
+   "hash": "082753b19f29bdbf",
+   "page": "4356038e-ec23-81ac-a8e9-c07fd5f72ce2"
+  },
+  "/arkiv/maskiner/iteration-2-fysisk-maskin.md": {
+   "hash": "cf3299a0c482551b",
+   "page": "4356038e-ec23-81d1-b3ba-efe3814f7e5b"
+  },
+  "/arkiv/maskiner/iteration-2-shadowscape-chronicles.md": {
+   "hash": "5cf4a01d12cac2d5",
+   "page": "4356038e-ec23-810f-b52e-d87fa011a000"
+  },
+  "/arkiv/maskiner/iteration-2-virtuell-maskin.md": {
+   "hash": "abfcacaa879a1e91",
+   "page": "4356038e-ec23-81f7-9ce7-e6a05f07c8ed"
+  },
+  "/arkiv/maskiner/motoriserad-rolodex.md": {
+   "hash": "2ec4696e37c1a5a9",
+   "page": "4356038e-ec23-8121-8cd5-da2543ab09da"
+  },
+  "/arkiv/maskiner/musikmaskinen.md": {
+   "hash": "8a226f91f1a58a5e",
+   "page": "4356038e-ec23-8103-9189-d1c5a76d8c02"
+  },
+  "/arkiv/maskiner/skuggmatningsinstrumentet.md": {
+   "hash": "46991b37457fd98b",
+   "page": "4356038e-ec23-8173-8d0d-d6763a6d2718"
+  },
+  "/arkiv/maskiner/umbra-machine.md": {
+   "hash": "c5f9118dcac33579",
+   "page": "4356038e-ec23-8135-920e-eac378db9663"
+  },
+  "/arkiv/personer/andreas-siess.md": {
+   "hash": "c0e905a7a6a85425",
+   "page": "4356038e-ec23-81ae-986b-c6bd7cc96d8d"
+  },
+  "/arkiv/personer/michael-johansson.md": {
+   "hash": "bf5e466dd257faa7",
+   "page": "4356038e-ec23-81fc-a91c-e9978e4df044"
+  },
+  "/arkiv/personer/oliver-ruf.md": {
+   "hash": "1638324c9c1670a9",
+   "page": "4356038e-ec23-8175-a845-d28829706bb7"
+  },
+  "/arkiv/platser/h-brs-bonn.md": {
+   "hash": "128ab76b943e03ce",
+   "page": "4356038e-ec23-8181-9930-f2f6861fe6f7"
+  },
+  "/arkiv/platser/hogskolan-kristianstad.md": {
+   "hash": "4b10d40fd7293942",
+   "page": "4356038e-ec23-81b5-aadc-f0ea6f5ab765"
+  },
+  "/arkiv/platser/inter-arts-center-malmo.md": {
+   "hash": "cb2e84c01eced00a",
+   "page": "4356038e-ec23-8171-bd41-f247c0d58468"
+  },
+  "/arkiv/platser/kulturkvarteret-kristianstad.md": {
+   "hash": "5ed98571411b1e66",
+   "page": "4356038e-ec23-8169-a66b-ff4203547f9b"
+  },
+  "/arkiv/platser/linkopings-universitet.md": {
+   "hash": "fb9a558150b531a9",
+   "page": "4356038e-ec23-8140-a7e1-e3e0d5cd4c64"
+  },
+  "/arkiv/platser/politecnico-milano.md": {
+   "hash": "f77fdd9274ffcf2f",
+   "page": "4356038e-ec23-810c-a616-dc183798f3db"
+  },
+  "/arkiv/platser/stadtkirche-karlsruhe.md": {
+   "hash": "038feee19fa19aed",
+   "page": "4356038e-ec23-81e5-8c67-fc4b25bd51cc"
+  },
+  "/arkiv/platser/tjornedala-konsthall.md": {
+   "hash": "6c044c2c373bc25f",
+   "page": "4356038e-ec23-8106-8d6f-e506def7982e"
+  },
+  "/arkiv/platser/vita-ladan.md": {
+   "hash": "7db174211f18d0c8",
+   "page": "4356038e-ec23-81f7-8d09-ca9abf74590c"
+  },
+  "/arkiv/utstallningar/report-from-the-shadowlands.md": {
+   "hash": "e42581e0aaf9e32f",
+   "page": "4356038e-ec23-818f-92a8-deb07870fdbf"
+  },
+  "/arkiv/utstallningar/skopein-vr-publiktester-2025.md": {
+   "hash": "bcf8cf2d2e49d303",
+   "page": "4356038e-ec23-81f6-b9eb-dd4ec82f6653"
+  },
+  "/arkiv/verk/shadow-palettes.md": {
+   "hash": "610cc2dbcfc629c2",
+   "page": "4356038e-ec23-81f2-afc2-eef2d76c4558"
+  },
+  "/arkiv/verk/shadowforming-akvareller.md": {
+   "hash": "ee251d54a2f61dc7",
+   "page": "4356038e-ec23-818f-898a-c004dcb5a62f"
+  },
+  "/arkiv/verk/skopein-vr.md": {
+   "hash": "49951deb4977fb74",
+   "page": "4356038e-ec23-8197-ac1c-e25b5ecb3946"
+  },
+  "/arkiv/verk/skopein.md": {
+   "hash": "62e86e6a17b847c1",
+   "page": "4356038e-ec23-8166-8364-f029d5c50656"
+  },
+  "/dokumentation/2020-hosten-start.md": {
+   "hash": "7c64a47fc78393ca",
+   "page": "4356038e-ec23-8167-b7bd-e7ee8c33078b"
+  },
+  "/dokumentation/2021-01-12-tensorflow.md": {
+   "hash": "bae07f7a3832bed4",
+   "page": "4356038e-ec23-8128-934f-dce2bc6061ac"
+  },
+  "/dokumentation/2021-06-basel.md": {
+   "hash": "2925f851fb869805",
+   "page": "4356038e-ec23-8118-94e6-eff59c69dfcf"
+  },
+  "/dokumentation/2021-moulding-a-mountain.md": {
+   "hash": "638721e7ceb26a2e",
+   "page": "4356038e-ec23-81a5-8a0f-f720467d0c8a"
+  },
+  "/dokumentation/2022-07-workshop-hkr.md": {
+   "hash": "6e1424a0846f5b57",
+   "page": "4356038e-ec23-81a9-8730-f61a93f4d032"
+  },
+  "/dokumentation/2022-skopein-karlsruhe.md": {
+   "hash": "1dd7dd950dedeee0",
+   "page": "4356038e-ec23-811b-8af2-d783c6acb85f"
+  },
+  "/dokumentation/2023-eksig-milano.md": {
+   "hash": "903776605ffb62cd",
+   "page": "4356038e-ec23-81ac-a875-fd6d21c554b0"
+  },
+  "/dokumentation/2025-09-publiktester.md": {
+   "hash": "78ec75bd253d3384",
+   "page": "4356038e-ec23-81ec-ab21-f4faebdbebc1"
+  },
+  "/dokumentation/2025-10-mote-i-bonn.md": {
+   "hash": "c152baa425a416e1",
+   "page": "4356038e-ec23-81d4-885a-e3bcd4df4497"
+  },
+  "/dokumentation/2026-05-16-utstallningstext.md": {
+   "hash": "751afb28b18ff88e",
+   "page": "4356038e-ec23-8144-8d7b-e6c7ff7ee865"
+  },
+  "/dokumentation/2026-08-vita-ladan.md": {
+   "hash": "3dd9d0377d4ac812",
+   "page": "4356038e-ec23-81b6-a8ad-d3133ead2667"
+  },
+  "/dokumentation/2026-10-02-kht-tangles.md": {
+   "hash": "1a32d97bdd3ec434",
+   "page": "4356038e-ec23-8197-9a29-f3c6958b1e58"
+  },
+  "/dokumentation/2026-11-linkoping.md": {
+   "hash": "2dcb72dd0bf08816",
+   "page": "4356038e-ec23-81aa-9b9a-cc7e59464f34"
+  },
+  "/utflode/inside-landscape-wandering-machine.md": {
+   "hash": "8dc29298d4766a12",
+   "page": "4356038e-ec23-81c3-84e2-d4e171e5a28b"
+  },
+  "/utflode/new-patterns-of-prototyping.md": {
+   "hash": "6244fbccd9c288f5",
+   "page": "4356038e-ec23-81b2-a61a-e0c5cdb1dcb1"
+  },
+  "/utflode/report-from-the-shadowlands-linkoping.md": {
+   "hash": "ca4040ea36fcd7ab",
+   "page": "4356038e-ec23-81ec-8706-c3a843b4d5e3"
+  },
+  "/utflode/report-from-the-shadowlands-utstallningstext.md": {
+   "hash": "63d73fdadf386659",
+   "page": "4356038e-ec23-81fb-86f9-d993beab8194"
+  },
+  "/utflode/the-willful-machine.md": {
+   "hash": "6840e4175d857f78",
+   "page": "4356038e-ec23-81a7-ab67-d0eaeefdc063"
+  },
+  "/utflode/umbra-machine-talmanus.md": {
+   "hash": "19058a5b1a718354",
+   "page": "4356038e-ec23-8113-8bbf-c76b05847180"
+  },
+  "/utflode/versioner/report-from-the-shadowlands-utstallningstext-v1.md": {
+   "hash": "4c23b1d7de70a843",
+   "page": "4356038e-ec23-819a-bcee-da6e0d90dacb"
+  },
+  "/utflode/versioner/umbra-machine-talmanus-v1.md": {
+   "hash": "7a1d6deee0f1b4b0",
+   "page": "4356038e-ec23-81b1-8ab0-fe38116d2a37"
+  }
+ }
+}
