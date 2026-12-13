@@ -1,0 +1,6 @@
+# Underlag från agenter (ej granskade)
+
+* [Inget hittat (webb): Drive-kopians undermapp WLM\WLM är tom](webb-drive-kopians-undermapp-wlm-wlm-ar-tom.md) - Frågan gäller var filer i en lokal kopia (H:\wlm\_google_drive\WLM\WLM) tog vägen. Det är en fråga om Michaels egna diskar och Google Drive-konto och går inte att belägga på den öppna webben, så webbd
+* [Underlag (webb): Maskinens tidigare namn](webb-maskinens-tidigare-namn.md) - Webben ger få spår av maskinens namn. Michaels egen blogg använder "the wandering machine" om iteration 2 våren 2022, och Audiovisual Symposium 2026 listar verket som "Report from the Shadowlands". Na
+* [Underlag (webb): När och var började WLM?](webb-nar-och-var-borjade-wlm.md) - Det tidigaste offentliga spåret hittat är mars 2022, då Michaels blogg redan talar om "the second iteration of the wandering machine". Iteration 1 måste alltså ha funnits före mars 2022, vilket stämme
+* [Underlag (webb): När testades Skopéin VR på Inter Arts Center?](webb-nar-testades-skopein-vr-pa-inter-arts-center.md) - Inter Arts Centers kalender listar en användarstudie av Skopéin VR fredag 12 september 2025, i två pass. Det kan vara en av de dagar som feedbackdokumentet kallar day 1/day 2, men webben säger inget o

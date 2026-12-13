@@ -10,6 +10,7 @@ Läs först [AGENTS.md](AGENTS.md). Granskningslista: [GRANSKA.md](GRANSKA.md).
 
 # WLM, Wandering Landscape Machine
 
+* [Förslag från agenter (ej granskade)](_forslag/)
 * [Arbetet: luckor, bud, påståenden](arbete/) - luckor, Michaels bud och påståendena texterna vilar på
 * [Arkivet: det som finns](arkiv/) - maskiner, utställningar, platser, personer, dokument och begrepp, med sökvägar till H:\wlm
 * [Forskningsdokumentation: löpande poster](dokumentation/) - daterade poster om vad som byggts, provats, ändrats och visats

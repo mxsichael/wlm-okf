@@ -45,6 +45,16 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på m
 
 ## lucka
 
+- [ ] [Andreas Siess i Villach: vid vilken institution?](_forslag/luckor/andreas-siess-i-villach-vid-vilken-institution.md) (overifierad)
+- [ ] [Hur påverkar flytten till Villach samarbetet?](_forslag/luckor/hur-paverkar-flytten-till-villach-samarbetet.md) (overifierad)
+- [ ] [Instrumentet på Fondazione Prada: lån från Jena?](_forslag/luckor/instrumentet-pa-fondazione-prada-lan-fran-jena.md) (overifierad)
+- [ ] [Konferenspappret från Audiovisual Symposium 2026](_forslag/luckor/konferenspappret-fran-audiovisual-symposium-2026.md) (overifierad)
+- [ ] [När flyttade bygget från Borrgatan till Bjärred?](_forslag/luckor/nar-flyttade-bygget-fran-borrgatan-till-bjarred.md) (overifierad)
+- [ ] [Performance i Norrköping eller installation i Löderup?](_forslag/luckor/performance-i-norrkoping-eller-installation-i-loderup.md) (overifierad)
+- [ ] [Var byggs och förvaras Umbra Machine?](_forslag/luckor/var-byggs-och-forvaras-umbra-machine.md) (overifierad)
+- [ ] [Varför såg inventeringen mapparna som tomma?](_forslag/luckor/varfor-sag-inventeringen-mapparna-som-tomma.md) (overifierad)
+- [ ] [Vem arrangerade visningen i Vita ladan?](_forslag/luckor/vem-arrangerade-visningen-i-vita-ladan.md) (overifierad)
+- [ ] [Vilken variant av den vita skuggan hör till talmanuset?](_forslag/luckor/vilken-variant-av-den-vita-skuggan-hor-till-talmanuset.md) (overifierad)
 - [ ] [Andreas Siess: Bonn eller Villach?](arbete/luckor/andreas-siess-ort.md) (granskad av människa)
 - [ ] [Drive-kopians undermapp WLM\WLM är tom](arbete/luckor/drive-kopians-undermapp.md) (overifierad)
 - [ ] [När testades Skopéin VR på Inter Arts Center?](arbete/luckor/iac-testdatum.md) (overifierad)
@@ -70,6 +80,10 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på m
 
 ## metod
 
+- [ ] [Inget hittat (webb): Drive-kopians undermapp WLM\WLM är tom](_forslag/underlag/webb-drive-kopians-undermapp-wlm-wlm-ar-tom.md) (overifierad)
+- [ ] [Underlag (webb): Maskinens tidigare namn](_forslag/underlag/webb-maskinens-tidigare-namn.md) (overifierad)
+- [ ] [Underlag (webb): När och var började WLM?](_forslag/underlag/webb-nar-och-var-borjade-wlm.md) (overifierad)
+- [ ] [Underlag (webb): När testades Skopéin VR på Inter Arts Center?](_forslag/underlag/webb-nar-testades-skopein-vr-pa-inter-arts-center.md) (overifierad)
 - [ ] [Bud: Andreas Siess: Bonn eller Villach?](arbete/bud/andreas-siess-ort-bud1.md) (granskad av människa)
 - [ ] [Bud: Vilken spegelgalvanometer är det?](arbete/bud/spegelgalvanometern-bud1.md) (granskad av människa)
 - [ ] [Bud: När och var hölls presentationen om Umbra Machine?](arbete/bud/talet-i-loderup-bud1.md) (granskad av människa)
