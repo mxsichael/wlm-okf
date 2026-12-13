@@ -199,10 +199,10 @@ updCount();
   r.oninput=upd; upd(); document.getElementById('visers').onchange=e=>{visErs=e.target.checked; heat=1;}; })();
 document.getElementById('export').onclick=async()=>{
   const ids=Object.keys(god).sort(); if(!ids.length){ alertBox('Inget godkänt ännu.'); return; }
-  const txt='Godkännanden OKF Mobela\n'+ids.map(i=>{ const g=G(i); return `${g.at} ${i} ${g.val}${g.tags?' taggar: '+g.tags.join('; '):''}  (${byId[i]?byId[i].title:''})`; }).join('\n');
+  const txt='Godkännanden OKF WLM\n'+ids.map(i=>{ const g=G(i); return `${g.at} ${i} ${g.val}${g.tags?' taggar: '+g.tags.join('; '):''}  (${byId[i]?byId[i].title:''})`; }).join('\n');
   let ok=false; try{ await navigator.clipboard.writeText(txt); ok=true; }catch(e){}
-  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'})); a.download='godkannanden_mobela.txt'; a.click();
-  alertBox((ok?'Kopierat och ':'')+'sparat som godkannanden_mobela.txt. Klistra in eller ladda upp i tråden.');
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'})); a.download='godkannanden_wlm.txt'; a.click();
+  alertBox((ok?'Kopierat och ':'')+'sparat som godkannanden_wlm.txt. Klistra in eller ladda upp i tråden.');
 };
 function alertBox(t){ const P=document.getElementById('panel'); const d=document.createElement('p'); d.className='hint'; d.style.cssText='background:#eef3ea;padding:8px'; d.textContent=t; P.prepend(d); }
 document.getElementById('search').oninput=e=>{ const q=e.target.value.toLowerCase(); if(!q) return;

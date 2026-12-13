@@ -1,5 +1,7 @@
 # WLM OKF med läs- och redigeringsläge, bara på lokala nätet (meguru 192.168.1.81:8091).
 # Nyckeln ligger i .env bredvid den här filen (OKF_NYCKEL=...). Den skriver Michael själv; den finns ingen annanstans.
+# Eget compose-projektnamn så att WLM aldrig delar projekt eller nätverk med Abadyls "redigera".
+name: wlm-okf
 services:
   wlm-okf:
     build:

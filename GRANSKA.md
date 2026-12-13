@@ -1,6 +1,6 @@
 # Granskningslista
 
-Rutorna här går inte att klicka i. Godkänn i stället i grafen (okf_mobela_graf.html): klicka på en nod, tryck Godkänn, och tryck sedan Kopiera godkännanden. Klistra in texten eller ladda upp filen godkannanden_mobela.txt i tråden, så lägger jag in `verified: {by: human:michael-johansson, at: ...}`. Du kan också skriva vilka du godkänner direkt i tråden.
+Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på meguru, http://192.168.1.81:8091/): klicka på en nod, tryck Godkänn, och tryck sedan Kopiera godkännanden. Klistra in texten eller ladda upp filen godkannanden_wlm.txt i tråden, så lägger jag in `verified: {by: human:michael-johansson, at: ...}`. Du kan också skriva vilka du godkänner direkt i tråden.
 
 
 ## dokumentation
@@ -46,6 +46,7 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (okf_mobela_gr
 ## lucka
 
 - [ ] [Andreas Siess: Bonn eller Villach?](arbete/luckor/andreas-siess-ort.md) (overifierad)
+- [ ] [Drive-kopians undermapp WLM\WLM är tom](arbete/luckor/drive-kopians-undermapp.md) (overifierad)
 - [ ] [När testades Skopéin VR på Inter Arts Center?](arbete/luckor/iac-testdatum.md) (overifierad)
 - [ ] [Maskinens tidigare namn](arbete/luckor/maskinens-tidigare-namn.md) (overifierad)
 - [ ] [När och var började WLM?](arbete/luckor/projektets-start.md) (overifierad)

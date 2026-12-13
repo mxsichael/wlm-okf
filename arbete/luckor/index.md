@@ -1,6 +1,7 @@
 # Luckor
 
 * [Andreas Siess: Bonn eller Villach?](andreas-siess-ort.md) - Var arbetar Andreas Siess nu: Bonn, Villach eller båda?
+* [Drive-kopians undermapp WLM\WLM är tom](drive-kopians-undermapp.md) - Var finns filerna som låg i H:\wlm\_google_drive\WLM\WLM vid inventeringen?
 * [När testades Skopéin VR på Inter Arts Center?](iac-testdatum.md) - Vilka dagar testades Skopéin VR på Inter Arts Center i Malmö, och när gjordes skuggmätningen där?
 * [Maskinens tidigare namn](maskinens-tidigare-namn.md) - Vilka namn har maskinen haft före Umbra Machine, och i vilken ordning?
 * [När och var började WLM?](projektets-start.md) - När och var började WLM, och vad var det första ni byggde?
