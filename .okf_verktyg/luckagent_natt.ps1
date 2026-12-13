@@ -4,7 +4,7 @@
 $ErrorActionPreference = "Continue"
 $repo  = "E:\agents\wlm-okf"
 $arkiv = "\\desiworld\wlm"          # NAS-spegeln av H:\wlm på meguru (justera om sökvägen blir en annan)
-$py    = "E:\agents\venv\Scripts\python.exe"
+$py    = "E:\agents\wlm\venv\Scripts\python.exe"
 $rap   = "E:\agents\wlm\reports"
 New-Item -ItemType Directory -Force $rap | Out-Null
 $log   = "$rap\luckagent_$(Get-Date -f yyyy-MM-dd).log"
