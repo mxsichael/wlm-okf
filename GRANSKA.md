@@ -54,7 +54,7 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på m
 - [ ] [När och var hölls presentationen om Umbra Machine?](arbete/luckor/talet-i-loderup.md) (overifierad)
 - [ ] [Tomma mappar i H:\wlm](arbete/luckor/tomma-mappar-i-h-wlm.md) (overifierad)
 - [ ] [Vem byggde de fysiska maskinerna?](arbete/luckor/vem-byggde-de-fysiska-maskinerna.md) (overifierad)
-- [ ] [Vita ladan: 15–21 eller 15–23 augusti 2026?](arbete/luckor/vita-ladan-datum.md) (overifierad)
+- [ ] [Vita ladan: 15–21 eller 15–23 augusti 2026?](arbete/luckor/vita-ladan-datum.md) (granskad av människa)
 
 ## maskin
 
@@ -70,6 +70,7 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på m
 
 ## metod
 
+- [ ] [Bud: Vita ladan: 15–21 eller 15–23 augusti 2026?](arbete/bud/vita-ladan-datum-bud1.md) (granskad av människa)
 - [ ] [Eigensinn](arkiv/begrepp/eigensinn.md) (overifierad)
 - [ ] [KHT-modellen (Knowledge Horizon Trajectory)](arkiv/begrepp/kht-modellen.md) (overifierad)
 - [ ] [Mind wandering och dagdrömmeri](arkiv/begrepp/mind-wandering.md) (overifierad)
