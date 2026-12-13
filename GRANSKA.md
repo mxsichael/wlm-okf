@@ -50,7 +50,7 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på m
 - [ ] [När testades Skopéin VR på Inter Arts Center?](arbete/luckor/iac-testdatum.md) (overifierad)
 - [ ] [Maskinens tidigare namn](arbete/luckor/maskinens-tidigare-namn.md) (overifierad)
 - [ ] [När och var började WLM?](arbete/luckor/projektets-start.md) (overifierad)
-- [ ] [Vilken spegelgalvanometer är det?](arbete/luckor/spegelgalvanometern.md) (overifierad)
+- [ ] [Vilken spegelgalvanometer är det?](arbete/luckor/spegelgalvanometern.md) (granskad av människa)
 - [ ] [När och var hölls presentationen om Umbra Machine?](arbete/luckor/talet-i-loderup.md) (granskad av människa)
 - [ ] [Tomma mappar i H:\wlm](arbete/luckor/tomma-mappar-i-h-wlm.md) (overifierad)
 - [ ] [Vem byggde de fysiska maskinerna?](arbete/luckor/vem-byggde-de-fysiska-maskinerna.md) (overifierad)
@@ -70,6 +70,7 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på m
 
 ## metod
 
+- [ ] [Bud: Vilken spegelgalvanometer är det?](arbete/bud/spegelgalvanometern-bud1.md) (granskad av människa)
 - [ ] [Bud: När och var hölls presentationen om Umbra Machine?](arbete/bud/talet-i-loderup-bud1.md) (granskad av människa)
 - [ ] [Bud: Vita ladan: 15–21 eller 15–23 augusti 2026?](arbete/bud/vita-ladan-datum-bud1.md) (granskad av människa)
 - [ ] [Eigensinn](arkiv/begrepp/eigensinn.md) (overifierad)
