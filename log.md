@@ -1,6 +1,7 @@
 # Logg
 
 ## 2026-12-13
+* **Update**: Michael fyllde i luckan [Tomma mappar i H:\wlm](arbete/luckor/tomma-mappar-i-h-wlm.md) med ett bud. (redigeringsläget)
 * **Update**: Michael fyllde i luckan [Andreas Siess: Bonn eller Villach?](arbete/luckor/andreas-siess-ort.md) med ett bud. (redigeringsläget)
 * **Update**: Michael fyllde i luckan [Vem byggde de fysiska maskinerna?](arbete/luckor/vem-byggde-de-fysiska-maskinerna.md) med ett bud. (redigeringsläget)
 * **Update**: Michael fyllde i luckan [Vilken spegelgalvanometer är det?](arbete/luckor/spegelgalvanometern.md) med ett bud. (redigeringsläget)
