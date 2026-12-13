@@ -1,6 +1,7 @@
 # Logg
 
 ## 2026-12-13
+* **Update**: Michael fyllde i luckan [När och var hölls presentationen om Umbra Machine?](arbete/luckor/talet-i-loderup.md) med ett bud. (redigeringsläget)
 * **Update**: Michael fyllde i luckan [Vita ladan: 15–21 eller 15–23 augusti 2026?](arbete/luckor/vita-ladan-datum.md) med ett bud. (redigeringsläget)
 ## 2026-12-12
 * **Initialization**: Bundle för WLM skapad av Claude som parallell till Abadyl-bundlen, utan gemensamt innehåll. Inget är granskat av Michael ännu.
