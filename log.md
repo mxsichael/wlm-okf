@@ -1,6 +1,7 @@
 # Logg
 
 ## 2026-12-13
+* **Update**: Michael kommenterade [Wandering Landscape Machine (WLM)](arkiv/begrepp/wandering-landscape-machine.md). (redigeringsläget)
 * **Creation**: Inget hittat (webb) till luckan [Drive-kopians undermapp WLM\WLM är tom](arbete/luckor/drive-kopians-undermapp.md): [förslag](_forslag/underlag/webb-drive-kopians-undermapp-wlm-wlm-ar-tom.md).
 * **Creation**: Underlag (webb) till luckan [När testades Skopéin VR på Inter Arts Center?](arbete/luckor/iac-testdatum.md): [förslag](_forslag/underlag/webb-nar-testades-skopein-vr-pa-inter-arts-center.md).
 * **Creation**: Underlag (webb) till luckan [Maskinens tidigare namn](arbete/luckor/maskinens-tidigare-namn.md): [förslag](_forslag/underlag/webb-maskinens-tidigare-namn.md).

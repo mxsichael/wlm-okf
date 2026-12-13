@@ -42,3 +42,6 @@ Namnet varierar i källorna: *The Wandering Machine*, *Wandering (Landscape) Mac
 [^sketch]: Research Sketch WLM, rubrik och bildtext.
 [^salen]: Ansökan till Salénstiftelsen.
 [^linkoping]: Text for Linköping audiovisual symposium, abstract.
+
+# Kommentarer
+* 2026-12-13 12:10 Michael: Nej Umbra machine är inte det övergripande namnet det är fortfarande wandering landscape machine. Umbra machine äär en variant kopplat till publikdeltagande musikskapande/spelande
