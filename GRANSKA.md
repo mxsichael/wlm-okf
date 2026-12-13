@@ -53,7 +53,7 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på m
 - [ ] [Vilken spegelgalvanometer är det?](arbete/luckor/spegelgalvanometern.md) (granskad av människa)
 - [ ] [När och var hölls presentationen om Umbra Machine?](arbete/luckor/talet-i-loderup.md) (granskad av människa)
 - [ ] [Tomma mappar i H:\wlm](arbete/luckor/tomma-mappar-i-h-wlm.md) (overifierad)
-- [ ] [Vem byggde de fysiska maskinerna?](arbete/luckor/vem-byggde-de-fysiska-maskinerna.md) (overifierad)
+- [ ] [Vem byggde de fysiska maskinerna?](arbete/luckor/vem-byggde-de-fysiska-maskinerna.md) (granskad av människa)
 - [ ] [Vita ladan: 15–21 eller 15–23 augusti 2026?](arbete/luckor/vita-ladan-datum.md) (granskad av människa)
 
 ## maskin
@@ -72,6 +72,7 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på m
 
 - [ ] [Bud: Vilken spegelgalvanometer är det?](arbete/bud/spegelgalvanometern-bud1.md) (granskad av människa)
 - [ ] [Bud: När och var hölls presentationen om Umbra Machine?](arbete/bud/talet-i-loderup-bud1.md) (granskad av människa)
+- [ ] [Bud: Vem byggde de fysiska maskinerna?](arbete/bud/vem-byggde-de-fysiska-maskinerna-bud1.md) (granskad av människa)
 - [ ] [Bud: Vita ladan: 15–21 eller 15–23 augusti 2026?](arbete/bud/vita-ladan-datum-bud1.md) (granskad av människa)
 - [ ] [Eigensinn](arkiv/begrepp/eigensinn.md) (overifierad)
 - [ ] [KHT-modellen (Knowledge Horizon Trajectory)](arkiv/begrepp/kht-modellen.md) (overifierad)
