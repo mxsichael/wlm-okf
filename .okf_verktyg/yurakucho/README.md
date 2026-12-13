@@ -3,7 +3,8 @@
 Parallella med Abadyls agenter men helt skilda: egen klon (`E:\agents\wlm-okf`), egna index och tillstånd
 (`E:\agents\wlm\state\`), egen config (`E:\agents\wlm\config\settings_wlm.json`), egna rapporter
 (`E:\agents\wlm\reports\` och `\\desiworld\mejiro\agents_reports_wlm\`) och egna schemalagda uppgifter.
-Det enda som delas är maskinen, Python-miljön `E:\agents\venv` och Ollama.
+Det enda som delas är maskinen och Ollama. WLM har en egen Python-miljö, `E:\agents\wlm\venv`
+(`pip install requests rapidfuzz python-docx pypdf pyyaml python-pptx`).
 
 Agenterna läser arkivet och skriver bara rapporter. `wlm_gemensamt.skrivbar()` vägrar varje sökväg i arkivet.
 
