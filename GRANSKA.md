@@ -45,7 +45,7 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på m
 
 ## lucka
 
-- [ ] [Andreas Siess: Bonn eller Villach?](arbete/luckor/andreas-siess-ort.md) (overifierad)
+- [ ] [Andreas Siess: Bonn eller Villach?](arbete/luckor/andreas-siess-ort.md) (granskad av människa)
 - [ ] [Drive-kopians undermapp WLM\WLM är tom](arbete/luckor/drive-kopians-undermapp.md) (overifierad)
 - [ ] [När testades Skopéin VR på Inter Arts Center?](arbete/luckor/iac-testdatum.md) (overifierad)
 - [ ] [Maskinens tidigare namn](arbete/luckor/maskinens-tidigare-namn.md) (overifierad)
@@ -70,6 +70,7 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på m
 
 ## metod
 
+- [ ] [Bud: Andreas Siess: Bonn eller Villach?](arbete/bud/andreas-siess-ort-bud1.md) (granskad av människa)
 - [ ] [Bud: Vilken spegelgalvanometer är det?](arbete/bud/spegelgalvanometern-bud1.md) (granskad av människa)
 - [ ] [Bud: När och var hölls presentationen om Umbra Machine?](arbete/bud/talet-i-loderup-bud1.md) (granskad av människa)
 - [ ] [Bud: Vem byggde de fysiska maskinerna?](arbete/bud/vem-byggde-de-fysiska-maskinerna-bud1.md) (granskad av människa)

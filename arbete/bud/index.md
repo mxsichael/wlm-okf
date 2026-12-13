@@ -1,5 +1,6 @@
 # Bud: Michaels svar på luckor
 
+* [Bud: Andreas Siess: Bonn eller Villach?](andreas-siess-ort-bud1.md) - Tidigare i Bonn från hösten 2026 i Villach
 * [Bud: Vilken spegelgalvanometer är det?](spegelgalvanometern-bud1.md) - finns här https://lowend.se/2026/11/27/den-vita-skuggan/, jag vet fortfarande inte exakt vilken av varianterna det är men på denna sida summerar jag sökandet efter intrumentet som visades på utställni
 * [Bud: När och var hölls presentationen om Umbra Machine?](talet-i-loderup-bud1.md) - den gjordes här och var också ett konferenspapper https://audiovisualsymposium.github.io/program.html
 * [Bud: Vem byggde de fysiska maskinerna?](vem-byggde-de-fysiska-maskinerna-bud1.md) - michael byggde den första i ateljen på Borrgatan i Malmö och den andra i studion i Bjärred
