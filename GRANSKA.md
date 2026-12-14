@@ -80,6 +80,10 @@ Rutorna här går inte att klicka i. Godkänn i stället i grafen (webbvyn på m
 
 ## metod
 
+- [ ] [Underlag (arkiv): Drive-kopians undermapp WLM\WLM är tom](_forslag/underlag/arkiv-drive-kopians-undermapp-wlm-wlm-ar-tom.md) (overifierad)
+- [ ] [Underlag (arkiv): Maskinens tidigare namn](_forslag/underlag/arkiv-maskinens-tidigare-namn.md) (overifierad)
+- [ ] [Underlag (arkiv): När och var började WLM?](_forslag/underlag/arkiv-nar-och-var-borjade-wlm.md) (overifierad)
+- [ ] [Underlag (arkiv): När testades Skopéin VR på Inter Arts Center?](_forslag/underlag/arkiv-nar-testades-skopein-vr-pa-inter-arts-center.md) (overifierad)
 - [ ] [Inget hittat (webb): Drive-kopians undermapp WLM\WLM är tom](_forslag/underlag/webb-drive-kopians-undermapp-wlm-wlm-ar-tom.md) (overifierad)
 - [ ] [Underlag (webb): Maskinens tidigare namn](_forslag/underlag/webb-maskinens-tidigare-namn.md) (overifierad)
 - [ ] [Underlag (webb): När och var började WLM?](_forslag/underlag/webb-nar-och-var-borjade-wlm.md) (overifierad)

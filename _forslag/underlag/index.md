@@ -1,5 +1,9 @@
 # Underlag från agenter (ej granskade)
 
+* [Underlag (arkiv): Drive-kopians undermapp WLM\WLM är tom](arkiv-drive-kopians-undermapp-wlm-wlm-ar-tom.md) - En lista över filsökvägar visar att filer relaterade till wlm\wlm finns på en E-enhet under sökvägen E:\lowend\wlm\wlm\ (nr 5).
+* [Underlag (arkiv): Maskinens tidigare namn](arkiv-maskinens-tidigare-namn.md) - Maskinen har tidigare kallats "The Wandering Landscape Machine Iteration 1" (stycke 2) samt "wandering landscape machine" (stycke 9).
+* [Underlag (arkiv): När och var började WLM?](arkiv-nar-och-var-borjade-wlm.md) - Michael Johansson och Andreas Siess har byggt och arbetat med maskinen sedan 2020 (stycke 5). Den första prototypen, döpt till "wandering landscape machine", var en riggad och animerad 3D-modell med 4
+* [Underlag (arkiv): När testades Skopéin VR på Inter Arts Center?](arkiv-nar-testades-skopein-vr-pa-inter-arts-center.md) - Projektperioden för Skopéin vid Inter Arts Center anges vara 2025-09-10 till 2025-09-12.
 * [Inget hittat (webb): Drive-kopians undermapp WLM\WLM är tom](webb-drive-kopians-undermapp-wlm-wlm-ar-tom.md) - Frågan gäller var filer i en lokal kopia (H:\wlm\_google_drive\WLM\WLM) tog vägen. Det är en fråga om Michaels egna diskar och Google Drive-konto och går inte att belägga på den öppna webben, så webbd
 * [Underlag (webb): Maskinens tidigare namn](webb-maskinens-tidigare-namn.md) - Webben ger få spår av maskinens namn. Michaels egen blogg använder "the wandering machine" om iteration 2 våren 2022, och Audiovisual Symposium 2026 listar verket som "Report from the Shadowlands". Na
 * [Underlag (webb): När och var började WLM?](webb-nar-och-var-borjade-wlm.md) - Det tidigaste offentliga spåret hittat är mars 2022, då Michaels blogg redan talar om "the second iteration of the wandering machine". Iteration 1 måste alltså ha funnits före mars 2022, vilket stämme
