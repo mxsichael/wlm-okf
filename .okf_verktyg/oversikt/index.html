@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Översikt</title>
+<style>
+:root{color-scheme:light;
+ --yta:#f6f5f2;--kort:#ffffff;--linje:#e3e1dc;--text:#191919;--text2:#666666;
+ --stapel:#257de0;--stapelbg:#e8eef7;--ok:#008a17;--varn:#b26b00;--fel:#c62828;--accent:#257de0}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;
+ --yta:#141414;--kort:#1e1e1e;--linje:#333;--text:#efefef;--text2:#9c9c9c;
+ --stapel:#338ced;--stapelbg:#26303d;--ok:#0aac23;--varn:#d28e05;--fel:#eb6263;--accent:#338ced}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--yta);color:var(--text)}
+header{padding:22px 28px 10px;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline}
+h1{margin:0;font-size:26px;font-weight:650}
+.under{color:var(--text2)}
+.tid{margin-left:auto;color:var(--text2);font-size:13px}
+main{padding:8px 28px 40px;display:grid;gap:18px;grid-template-columns:repeat(12,1fr)}
+section{background:var(--kort);border:1px solid var(--linje);border-radius:10px;padding:16px 18px;grid-column:span 12}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--text2);margin:0 0 12px;font-weight:600}
+.s8{grid-column:span 8}.s4{grid-column:span 4}.s6{grid-column:span 6}
+@media (max-width:1000px){.s8,.s4,.s6{grid-column:span 12}}
+.rutor{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.ruta{border:1px solid var(--linje);border-radius:8px;padding:10px 12px}
+.ruta .tal{font-size:28px;font-weight:650;font-variant-numeric:tabular-nums}
+.ruta .etikett{color:var(--text2);font-size:13px}
+.ruta .liten{color:var(--text2);font-size:12px}
+.rot{margin-top:16px}
+.rot h3{font-size:15px;margin:0 0 2px}
+.rot .meta{color:var(--text2);font-size:12px;margin-bottom:8px;word-break:break-all}
+.rad{display:grid;grid-template-columns:110px 1fr 70px;gap:8px;align-items:center;font-size:13px;margin:3px 0}
+.bar{height:12px;background:var(--stapelbg);border-radius:3px;position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:var(--stapel);border-radius:0 4px 4px 0;min-width:2px}
+.rad .v{text-align:right;font-variant-numeric:tabular-nums}
+details{margin-top:8px}summary{cursor:pointer;color:var(--accent);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{padding:4px 6px;border-bottom:1px solid var(--linje);text-align:left;vertical-align:top}
+th{color:var(--text2);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.agent{border-top:1px solid var(--linje);padding:10px 0}
+.agent:first-of-type{border-top:0;padding-top:0}
+.agent .namn{font-weight:600}
+.lage{font-size:12px;padding:1px 7px;border-radius:10px;border:1px solid currentColor;margin-left:6px;white-space:nowrap}
+.lage.ok{color:var(--ok)}.lage.sen{color:var(--varn)}.lage.okand,.lage.vid_behov{color:var(--text2)}
+.agent ul{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--text2)}
+.agent .info{font-size:13px;color:var(--text2)}
+.framsteg{height:16px;border-radius:4px;overflow:hidden;display:flex;gap:2px;background:var(--kort);margin:6px 0}
+.framsteg span{display:block;height:100%}
+.f-fylld{background:var(--ok)}.f-oppen{background:var(--varn)}.f-ersatt{background:var(--text2);opacity:.45}
+.forklaring{font-size:12px;color:var(--text2);display:flex;gap:14px;flex-wrap:wrap}
+.forklaring b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.logg{max-height:520px;overflow:auto;margin:0;padding-left:18px}.logg li{font-size:13px;margin:3px 0}.logg .d{color:var(--text2);font-variant-numeric:tabular-nums;margin-right:6px}
+.fel{color:var(--fel)}
+a{color:var(--accent)}
+svg.spark{width:100%;height:46px;display:block}
+.tom{color:var(--text2);font-size:13px}
+</style>
+</head>
+<body>
+<header><h1 id="titel">Översikt</h1><span class="under" id="undertitel"></span><span class="tid" id="tid">Laddar…</span></header>
+<main id="main"></main>
+<script>
+const KAT={bilder:"Bilder",texter:"Texter",film:"Film",ljud:"Ljud","3d_och_cad":"3D och CAD",kod:"Kod och webb",paket:"Paket (zip m.m.)",ovrigt:"Övrigt"};
+const fmt=n=>(n??0).toLocaleString("sv-SE");
+const gb=b=>b>=1e9?(b/1e9).toLocaleString("sv-SE",{maximumFractionDigits:1})+" GB":(b/1e6).toLocaleString("sv-SE",{maximumFractionDigits:0})+" MB";
+const tid=s=>s?new Date(s).toLocaleString("sv-SE",{dateStyle:"short",timeStyle:"short"}):"–";
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const el=(html)=>{const t=document.createElement("template");t.innerHTML=html.trim();return t.content.firstChild};
+
+async function ladda(){
+  let s,h=[];
+  try{s=await (await fetch("status.json",{cache:"no-store"})).json()}catch(e){document.getElementById("tid").innerHTML='<span class="fel">Ingen status.json ännu. Kör insamla.py.</span>';return}
+  try{h=(await (await fetch("historik.jsonl",{cache:"no-store"})).text()).trim().split("\n").filter(Boolean).map(JSON.parse)}catch(e){}
+  Object.assign(KAT,s.kategorinamn||{});
+  document.title="Översikt · "+(s.projekt||"");
+  document.getElementById("titel").textContent=s.projekt||"Översikt";
+  document.getElementById("undertitel").textContent=s.undertitel||"";
+  document.getElementById("tid").textContent="Agentdel uppdaterad "+tid(s.uppdaterad)+" · material räknat "+tid(s.material_tid);
+  const m=document.getElementById("main");m.innerHTML="";
+  m.append(materialSektion(s,h));
+  m.append(agentSektion(s));
+  if(s.okf){m.append(luckSektion(s.okf,h));m.append(loggSektion(s.okf))}
+  if((s.lankar||[]).length)m.append(el(`<section><h2>Länkar</h2>${s.lankar.map(l=>`<a href="${esc(l.url)}">${esc(l.namn)}</a>`).join(" · ")}</section>`));
+}
+
+function materialSektion(s,h){
+  const roots=s.material.filter(r=>r.nabar);
+  const tot={};let filer=0,byte=0;
+  for(const r of roots){filer+=r.filer;byte+=r.byte;for(const[k,v]of Object.entries(r.kategorier))tot[k]=(tot[k]||0)+v.antal}
+  const sec=el(`<section class="s8"><h2>Material</h2></section>`);
+  const rutor=el(`<div class="rutor"></div>`);
+  rutor.append(el(`<div class="ruta"><div class="tal">${fmt(filer)}</div><div class="etikett">filer totalt</div><div class="liten">${gb(byte)}</div></div>`));
+  for(const k of Object.keys(KAT)){if(!tot[k])continue;
+    rutor.append(el(`<div class="ruta"><div class="tal">${fmt(tot[k])}</div><div class="etikett">${esc(KAT[k])}</div></div>`))}
+  sec.append(rutor);
+  if(h.length>1){const pts=h.map(x=>Object.values(x.filer||{}).reduce((a,b)=>a+(b||0),0));sec.append(spark(pts,"Antal filer över tid"))}
+  for(const r of s.material){
+    if(!r.nabar){sec.append(el(`<div class="rot"><h3>${esc(r.namn)}</h3><div class="meta">${esc(r.sokvag)} · <span class="fel">${esc(r.fel)}</span></div></div>`));continue}
+    const max=Math.max(...Object.values(r.kategorier).map(v=>v.antal),1);
+    const d=el(`<div class="rot"><h3>${esc(r.namn)}</h3><div class="meta">${esc(r.sokvag)} · ${fmt(r.filer)} filer i ${fmt(r.mappar)} mappar · ${gb(r.byte)} · senast ändrad ${tid(r.senast_andrad)}${r.avbruten?' · <span class="fel">genomgången avbröts (tidsgräns), siffrorna är för låga</span>':''}</div></div>`);
+    for(const k of Object.keys(KAT)){const v=r.kategorier[k];if(!v||!v.antal)continue;
+      d.append(el(`<div class="rad" title="${esc(KAT[k])}: ${fmt(v.antal)} filer, ${gb(v.byte)}"><span>${esc(KAT[k])}</span><span class="bar"><i style="width:${100*v.antal/max}%"></i></span><span class="v">${fmt(v.antal)}</span></div>`))}
+    d.append(el(`<details><summary>Undermappar och filtyper</summary>
+      <table><tr><th>Undermapp</th><th class="n">Filer</th><th class="n">Storlek</th></tr>${r.undermappar.map(u=>`<tr><td>${esc(u.namn)}</td><td class="n">${fmt(u.antal)}</td><td class="n">${gb(u.byte)}</td></tr>`).join("")}</table>
+      <p class="tom">Vanligaste filtyper: ${r.vanligaste_filtyper.map(([e,n])=>esc(e)+" "+fmt(n)).join(" · ")}</p></details>`));
+    sec.append(d)}
+  return sec;
+}
+
+function agentSektion(s){
+  const sec=el(`<section class="s4"><h2>Agenterna</h2></section>`);
+  if(!s.agenter.length)sec.append(el(`<p class="tom">Inga agenter konfigurerade.</p>`));
+  const ord={ok:"i fas",sen:"försenad",okand:"ingen körning hittad",vid_behov:"körs vid behov"};
+  const ikon={ok:"✓",sen:"!",okand:"?",vid_behov:"○"};
+  for(const a of s.agenter){
+    const d=el(`<div class="agent"><div><span class="namn">${esc(a.namn)}</span><span class="lage ${a.lage}">${ikon[a.lage]} ${ord[a.lage]}</span></div>
+      <div class="info">${esc(a.beskrivning||"")}${a.schema?` · ${esc(a.schema)}`:""}${a["var"]?` · ${esc(a["var"])}`:""}</div>
+      <div class="info">Senast: ${tid(a.senast)}${a.git?` · ”${esc(a.git.meddelande)}”`:""}</div></div>`);
+    if(a.rapport){d.append(el(`<div class="info">Rapport: ${a.rapport.helt?`<a href="${esc(a.rapport.helt)}" target="_blank">${esc(a.rapport.fil)}</a>`:esc(a.rapport.fil)}</div>`));
+      if((a.rapport.utdrag||[]).length)d.append(el(`<ul>${a.rapport.utdrag.map(x=>`<li>${esc(x.replace(/^[-*#\s]+/,""))}</li>`).join("")}</ul>`))}
+    sec.append(d)}
+  return sec;
+}
+
+function luckSektion(o,h){
+  const L=o.luckor,tot=L.oppna+L.fyllda+L.ersatta||1;
+  const sec=el(`<section class="s6"><h2>Skrivandet: luckor och förslag</h2></section>`);
+  sec.append(el(`<div class="rutor">
+    <div class="ruta"><div class="tal">${fmt(L.oppna)}</div><div class="etikett">öppna luckor</div></div>
+    <div class="ruta"><div class="tal">${fmt(L.fyllda)}</div><div class="etikett">fyllda luckor</div></div>
+    <div class="ruta"><div class="tal">${fmt(Object.values(o.forslag_att_granska).reduce((a,b)=>a+b,0))}</div><div class="etikett">förslag att granska</div><div class="liten">${Object.entries(o.forslag_att_granska).map(([k,v])=>esc(k)+" "+v).join(" · ")}</div></div>
+    <div class="ruta"><div class="tal">${fmt(o.begrepp)}</div><div class="etikett">begrepp i grafen</div></div></div>`));
+  sec.append(el(`<div><div class="framsteg" role="img" aria-label="${L.fyllda} fyllda, ${L.oppna} öppna, ${L.ersatta} ersatta luckor">
+    <span class="f-fylld" style="width:${100*L.fyllda/tot}%"></span><span class="f-oppen" style="width:${100*L.oppna/tot}%"></span><span class="f-ersatt" style="width:${100*L.ersatta/tot}%"></span></div>
+    <div class="forklaring"><span><b class="f-fylld"></b>fyllda ${L.fyllda}</span><span><b class="f-oppen"></b>öppna ${L.oppna}</span><span><b class="f-ersatt"></b>ersatta ${L.ersatta}</span></div></div>`));
+  const hl=h.filter(x=>x.luckor);if(hl.length>1)sec.append(spark(hl.map(x=>x.luckor.oppna),"Öppna luckor över tid"));
+  sec.append(el(`<details><summary>Öppna luckor (${o.oppna_luckor.length})</summary><ul>${o.oppna_luckor.map(x=>`<li>${esc(x.titel)}</li>`).join("")}</ul></details>`));
+  sec.append(el(`<details><summary>Begrepp per typ</summary><table>${o.typer.map(([t,n])=>`<tr><td>${esc(t)}</td><td class="n">${n}</td></tr>`).join("")}</table></details>`));
+  return sec;
+}
+
+function loggSektion(o){
+  return el(`<section class="s6"><h2>Senaste händelser</h2>${o.logg.length?`<ul class="logg">${o.logg.map(x=>`<li><span class="d">${esc(x.datum)}</span>${esc(x.text.replace(/^Creation:/,"Nytt:").replace(/^Update:/,"Ändrat:").replace(/^Deletion:/,"Borttaget:"))}</li>`).join("")}</ul>`:'<p class="tom">Ingen logg.</p>'}</section>`);
+}
+
+function spark(pts,namn){
+  const w=300,hh=40,mn=Math.min(...pts),mx=Math.max(...pts),r=mx-mn||1;
+  const xy=pts.map((v,i)=>[i*(w/(pts.length-1)),hh-4-(v-mn)/r*(hh-8)]);
+  const d="M"+xy.map(p=>p.map(n=>n.toFixed(1)).join(",")).join("L");
+  const last=xy[xy.length-1];
+  return el(`<div style="margin-top:12px"><div class="tom">${esc(namn)}: ${fmt(pts[0])} → ${fmt(pts[pts.length-1])}</div>
+    <svg class="spark" viewBox="0 0 ${w} ${hh}" preserveAspectRatio="none"><title>${esc(namn)}</title><path d="${d}" fill="none" stroke="var(--stapel)" stroke-width="2" vector-effect="non-scaling-stroke"/><circle cx="${last[0]}" cy="${last[1]}" r="3" fill="var(--stapel)"/></svg></div>`);
+}
+ladda();setInterval(ladda,5*60*1000);
+</script>
+</body>
+</html>

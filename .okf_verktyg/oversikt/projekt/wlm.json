@@ -1,0 +1,27 @@
+{
+  "projekt": "Wandering Landscape Machine (WLM)",
+  "undertitel": "Material, agenter och skrivande",
+  "utdatamapp": "H:\\agents\\oversikt\\wlm\\data",
+  "rapportmapp": "\\\\desiworld\\mejiro\\agents_reports_wlm",
+  "material": [
+    {"namn": "Materialet (H:\\wlm på meguru)", "sokvag": "H:\\wlm", "max_sekunder": 1800}
+  ],
+  "okf": {
+    "bundle": "H:\\agents\\wlm_okf_webb\\wlm-okf",
+    "lucktyp": "Lucka",
+    "fylld_nyckel": "x-wlm-lucka-status",
+    "loggrader": 25
+  },
+  "agenter": [
+    {"namn": "Bevakning (watch)", "beskrivning": "Nya, ändrade och borttagna filer i arkivet (\\\\desiworld\\wlm)", "schema": "dagligen 02:00", "var": "yurakucho", "rapport": "watch_*.md", "forvantad_timmar": 26},
+    {"namn": "Luckagent, arkiv", "beskrivning": "Söker underlag i arkivet till öppna luckor", "schema": "dagligen 05:00", "var": "yurakucho", "git": "Luckagent (arkiv)", "rapport": "luckagent_*.log", "forvantad_timmar": 26},
+    {"namn": "Luckagent, webb", "beskrivning": "Söker underlag på webben till öppna luckor", "schema": "dagligen 07:17", "var": "moln", "git": "Luckagent (webb)", "forvantad_timmar": 26},
+    {"namn": "Notion-synk", "beskrivning": "Speglar grafen till Notion (WLM OKF) och hämtar dina fält tillbaka", "schema": "07:22 och 14:22", "var": "moln", "git": "Notion-synk", "forvantad_timmar": 18},
+    {"namn": "Dubblettskanning", "beskrivning": "Hittar identiska filer (SHA-256), bara rapport", "schema": "söndagar 00:30", "var": "yurakucho", "rapport": "dupsummary_*.md", "forvantad_timmar": 170},
+    {"namn": "Källinventering", "beskrivning": "Källor och citat i arkivets texter (Ollama)", "schema": "lördagar 00:30", "var": "yurakucho", "rapport": "arkivkallor_*.md", "forvantad_timmar": 170}
+  ],
+  "lankar": [
+    {"namn": "Grafen (läs/redigera)", "url": "http://192.168.1.81:8091/"},
+    {"namn": "Notion: WLM OKF", "url": "https://app.notion.com/p/4346038eec23816d9e6ade1154d905cb"}
+  ]
+}
