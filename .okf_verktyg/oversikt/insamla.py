@@ -36,7 +36,7 @@ def iso(ts):
 
 # ---------- material ----------
 
-def rakna_rot(namn, sokvag, max_sek):
+def rakna_rot(namn, sokvag, max_sek, hoppa_over=()):
     p = Path(sokvag)
     res = {"namn": namn, "sokvag": str(sokvag), "nabar": False}
     if not p.exists():
@@ -46,6 +46,7 @@ def rakna_rot(namn, sokvag, max_sek):
     kat = {k: {"antal": 0, "byte": 0} for k in list(KATEGORIER) + ["ovrigt"]}
     ext_r, under = {}, {}
     nyast, filer, mappar, avbruten = 0, 0, 0, False
+    hoppa = {h.lower() for h in hoppa_over}
     stack = [(p, None)]
     while stack:
         if time.time() - start > max_sek:
@@ -58,7 +59,7 @@ def rakna_rot(namn, sokvag, max_sek):
                     try:
                         if e.is_dir(follow_symlinks=False):
                             mappar += 1
-                            if not e.name.startswith(("@", "#recycle", "$RECYCLE")):
+                            if not e.name.startswith(("@", "#recycle", "$RECYCLE")) and e.name.lower() not in hoppa:
                                 stack.append((e.path, topp or e.name))
                             continue
                         if e.name.lower() in SKRAP or e.name.startswith("._"):
@@ -277,7 +278,7 @@ def main():
     if arg.snabb and gammal.get("material"):
         material, material_tid = gammal["material"], gammal.get("material_tid")
     else:
-        material = [rakna_rot(r["namn"], r["sokvag"], r.get("max_sekunder", 1800)) for r in konf.get("material", [])]
+        material = [rakna_rot(r["namn"], r["sokvag"], r.get("max_sekunder", 1800), r.get("hoppa_over", [])) for r in konf.get("material", [])]
         material_tid = nu().isoformat(timespec="seconds")
     status = {
         "projekt": konf.get("projekt"), "undertitel": konf.get("undertitel", ""),
