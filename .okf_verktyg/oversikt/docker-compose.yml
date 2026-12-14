@@ -1,0 +1,15 @@
+# Översikt (dashboard) för WLM. Bara på lokala nätet (meguru 192.168.1.81:8092).
+# Helt skild från Abadyls översikt (8093): eget compose-projekt, egen container, egen datamapp.
+# Servern är bara läsande och ser bara datamappen; insamla.py körs separat (se kor_insamling.ps1).
+name: wlm-oversikt
+services:
+  oversikt-wlm:
+    build: .
+    restart: unless-stopped
+    environment:
+      PORT: "8092"
+    ports:
+      - "192.168.1.81:8092:8092"
+    volumes:
+      - .:/kod:ro
+      - H:/agents/oversikt/wlm/data:/data:ro
