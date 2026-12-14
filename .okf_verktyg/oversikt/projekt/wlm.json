@@ -4,7 +4,7 @@
   "utdatamapp": "H:\\agents\\oversikt\\wlm\\data",
   "rapportmapp": "\\\\desiworld\\mejiro\\agents_reports_wlm",
   "material": [
-    {"namn": "Materialet (H:\\wlm på meguru)", "sokvag": "H:\\wlm", "max_sekunder": 1800}
+    {"namn": "Materialet (H:\\wlm på meguru)", "sokvag": "H:\\wlm", "max_sekunder": 1800, "hoppa_over": [".SynologyWorkingDirectory"]}
   ],
   "okf": {
     "bundle": "H:\\agents\\wlm_okf_webb\\wlm-okf",

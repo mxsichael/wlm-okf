@@ -22,7 +22,7 @@ Allt projektspecifikt ligger i `projekt/<namn>.json`. Koden innehåller inga pro
 
 - `projekt`, `undertitel`: rubrik.
 - `utdatamapp`: var status.json hamnar (samma mapp monteras i containern).
-- `material`: lista av `{namn, sokvag, max_sekunder}`. Mappar som inte nås visas som "inte nåbar just nu".
+- `material`: lista av `{namn, sokvag, max_sekunder, hoppa_over}`. `hoppa_over` är mappnamn som inte räknas, var de än ligger (t.ex. `.SynologyWorkingDirectory`). Mappar som inte nås visas som "inte nåbar just nu".
 - `rapportmapp`: där agenternas rapporter ligger.
 - `okf.bundle`: lokal klon av OKF-repot (för luckor, förslag och logg). Kan utelämnas.
 - `agenter`: `{namn, beskrivning, schema, var, rapport (filmönster), git (text i commit-meddelandet), forvantad_timmar}`. `forvantad_timmar: null` betyder "körs vid behov" (aldrig försenad).
